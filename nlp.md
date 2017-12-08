@@ -3,7 +3,7 @@
 
 # 自然语言处理  
 
-## 一、理论  
+## 一、基础理论  
 
 ***
 * 二元词（bigram）  
@@ -20,7 +20,7 @@
   * word2vec  
 
 
-## 二、技术  
+## 二、核心技术  
 
 ***
 ### 理解单词  
@@ -158,7 +158,7 @@
 ***
 
 
-## 三、需求  
+## 三、市场需求  
 
 ***
 NLP首先是会在信息准备的充分的，并且服务方式本身就是知识和信息的领域产生突破。如司法领域，它的服务本身也有信息，它就会首先使用NLP。NLP最主要将会用在以下五个领域，医疗、金融、教育、媒体和司法。  
@@ -183,7 +183,7 @@ NLP首先是会在信息准备的充分的，并且服务方式本身就是知�
 
 
 
-## 四、产品  
+## 四、销售产品  
 
 ***
 ### 机器人
@@ -192,15 +192,18 @@ NLP首先是会在信息准备的充分的，并且服务方式本身就是知�
 * Google Now  
 * 微软 Cortana   
 
-## 五、[公司](https://github.com/sennchi/ai/wiki/nlpcompany)    
+## 五、[公司运作](https://github.com/sennchi/ai/wiki/nlpcompany)    
+
+***
+## 六、商业模式  
 
 ***
 
-## 六、[专家](https://github.com/sennchi/ai/wiki/aizhuanjia)  
+## 七、[专家](https://github.com/sennchi/ai/wiki/aizhuanjia)  
 
 ***
 
-## 七、学术机构    
+## 八、学术机构    
 * ACL  
 * NAACL  
 * EMNLP  
@@ -209,7 +212,14 @@ NLP首先是会在信息准备的充分的，并且服务方式本身就是知�
 * SIGIR  
 * CIKM  
 
-## 八、开源项目  
+## 九、开源项目  
+### 技术框架  
+* NLTK  
+
+
+
+  
+### 开源项目      
 * [Apache OpenNLP](http://opennlp.apache.org)  
 * [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/)  
 * https://github.com/carpedm20/lstm-char-cnn-tensorflow  
