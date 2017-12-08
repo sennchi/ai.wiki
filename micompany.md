@@ -6,6 +6,7 @@
 * [百分点](https://github.com/sennchi/ai/wiki/bfd)  
 * [中科闻歌](https://github.com/sennchi/ai/wiki/zkwg)  
 * [凡闻科技](https://github.com/sennchi/ai/wiki/fwkj)    
+* [网智天元](https://github.com/sennchi/ai/wiki/wzty)  
 * [海量](https://github.com/sennchi/ai/wiki/hl)   
 * [荣之联](https://github.com/sennchi/ai/wiki/rzl)   
 * [国双](https://github.com/sennchi/ai/wiki/gs)   
