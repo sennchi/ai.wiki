@@ -23,6 +23,27 @@
 ## 二、核心技术  
 
 ***
+
+### 技术框架  
+* NLTK  
+* OpenNLP  
+[官网](http://opennlp.apache.org),Apache官方的基于机器学习的nlp框架。OpenNLP支持常见的nlp任务。 [OpenNLP工具模型](http://opennlp.sourceforge.net/models-1.5/)。  
+* TextTeaser  
+python代码[github下载](https://github.com/DataTeaser/textteaser), TextTeaser是用于自动摘要的一个python框架库。其商业支持由DataTeaser提供。
+* MALLET  
+java写的开源nlp框架。  
+
+### 开源项目      
+* [Apache OpenNLP](http://opennlp.apache.org)  
+* [TextTeaser](https://github.com/DataTeaser/textteaser)  
+自动摘要python库。  
+* [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/)  
+* https://github.com/carpedm20/lstm-char-cnn-tensorflow  
+* [DL4NLP](https://github.com/zoneplus/DL4NLP)   
+* [MALLET](https://github.com/zoneplus/DL4NLP) 
+[官网](http://mallet.cs.umass.edu)  
+* https://github.com/HIT-SCIR/scir-training-day   
+
 ### 理解单词  
 * 分词(word segmentation)  
 分词方法可以分为基于词典和基于统计两种方法，最新的方法是多种方法的混合。  
@@ -212,19 +233,7 @@ NLP首先是会在信息准备的充分的，并且服务方式本身就是知�
 * SIGIR  
 * CIKM  
 
-## 九、开源项目  
-### 技术框架  
-* NLTK  
-* OpenNLP  
 
-
-  
-### 开源项目      
-* [Apache OpenNLP](http://opennlp.apache.org)  
-* [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/)  
-* https://github.com/carpedm20/lstm-char-cnn-tensorflow  
-* [DL4NLP](https://github.com/zoneplus/DL4NLP)   
-* https://github.com/HIT-SCIR/scir-training-day   
 
 ## 九、概念  
 * syntax 句法   
