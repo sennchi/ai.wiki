@@ -55,8 +55,7 @@
 * 捷通华声  
 * 快商通  
 * 纵目科技  
-* 网智天元  
-网智天元[官网](http://www.wiseweb.com.cn)，大数据公司，包括媒体大数据。参入过中金社项目投标。
+* [网智天元](https://github.com/sennchi/ai/wiki/wzty)  
 * 中通网络  
 * 索信达  
 * 思比科微电子  
