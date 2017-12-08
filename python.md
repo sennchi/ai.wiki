@@ -12,6 +12,8 @@ NumPy是一个科学计算库。
 * Scikit-learn  
 [官网](http://scikit-learn.org)   
 Scikit-learn是传统的机器学习库，提供了完整的特征工程工具，比如归一化、one-hot编码，实现了很多经典机器学习算法，如线性回归、决策树、各种Boost、SVM、神经网络，并封装成为类库模块，运行于CPU，最后还有交叉验证等评估工具。如果是深度学习框架请选用tensorflow。
+* TextTeaser  
+python代码[github下载](https://github.com/DataTeaser/textteaser), TextTeaser是用于nlp自动摘要的一个python框架库。其商业支持由DataTeaser提供。  
 
 
 ### 编程语法  
