@@ -1,6 +1,6 @@
 
 # 媒体智能  
-[<-返回上一级](https://github.com/sennchi/kb/wiki)  
+[<-返回上一级](https://github.com/sennchi/ai/wiki)  
 
 我对媒体发展趋势整体架构的框架式描述经历了两个版本的升级，可以称之为Media1.0架构和Media2.0架构。  
   
@@ -18,9 +18,9 @@
 ### 数据  
 
 ## 二、核心技术  
-### [NLP技术](https://github.com/sennchi/kb/wiki/nlp)  
-### [深度学习](https://github.com/sennchi/kb/wiki/deeplearning)  
-### [大数据应用技术](https://github.com/sennchi/kb/wiki/bigdata)  
+### [NLP技术](https://github.com/sennchi/ai/wiki/nlp)  
+### [深度学习](https://github.com/sennchi/ai/wiki/deeplearning)  
+### [大数据应用技术](https://github.com/sennchi/ai/wiki/bigdata)  
 
 ## 三、市场需求  
 媒体智能的三大应用领域：智能生产，精准传播，数据服务  
@@ -43,7 +43,7 @@
 运用Speech to text技术自动给视频追加字幕。案例：AutoEdit等。  
  * 关联稿件推荐      
  * 编辑素材推荐      
- * [机器人写稿](https://github.com/sennchi/kb/wiki/robotwritter)   
+ * [机器人写稿](https://github.com/sennchi/ai/wiki/robotwritter)   
 用于自动化机器撰稿。案例：美联社、腾讯DreamWriter、搜狐智能报盘、今日头条小明、新华社快笔小新、NarrativeScience、AutomatedInsights、福布斯、Comcast、华盛顿邮报Heliograf、洛杉矶时报QuakeBot等。
  * 视频自动合成  
 根据文本、语音、图片、动画自动合成一段视频。  
@@ -142,7 +142,7 @@
      * 用户分析  
 分析网站访客新老、地域、系统环境、忠诚度等属性的分布情况，帮助洞察网站用户特征。分析任意时间段内的新增用户、留存用户、活跃用户、流失用户、回流用户等指标，实时掌握用户量的变化趋势，以及用户的生命周期分布。    
    * 移动端洞察  
- * [NLP语义分析](https://github.com/sennchi/kb/wiki/nlp)  
+ * [NLP语义分析](https://github.com/sennchi/ai/wiki/nlp)  
  * 智能搜索  
  * 用户画像  
  * 版权交易  
@@ -170,14 +170,14 @@
 2016年，由敦煌研究院、微软亚洲研究院和微软亚洲互联网工程院联合研发的人工智能讲解员“敦煌小冰”在金秋小长假正式上线，并迅速成为敦煌的“网红”。“敦煌小冰”还入驻敦煌研究院微信公众号，每天回答上千次游客提问，成为一个疏解旅游接待压力的新途径。    
 * 贤二小法师  
 贤二小法师是北京龙泉寺推出的智能机器人，它能够在网上与人们对话，把佛学中的一些哲理用聪明又卖萌的形式说出来。这个小机器人用到的只是非常简单的人工智能技术，却引起了很多人对龙泉寺的好奇，不仅让佛法文化更加喜闻乐见，还带动了“贤二小法师”以及龙泉寺其他周边产品的市场。  
-# [其他](https://github.com/sennchi/mi/wiki/micompany)
+# [其他](https://github.com/sennchi/ai/wiki/micompany)
 
 
-## 五、[公司运作](https://github.com/sennchi/mi/wiki/micompany)
+## 五、[公司运作](https://github.com/sennchi/ai/wiki/micompany)
 ## 六、商业模式    
 ### 卖数据  
 
-## 附录1、[专家](https://github.com/sennchi/mi/wiki/aizhuanjia)  
+## 附录1、[专家](https://github.com/sennchi/ai/wiki/aizhuanjia)  
 
 ## 附录2、招标项目  
 * 新华社“一带一路”经济信息服务项目-新华丝路数据库智能化升级子项    
