@@ -32,6 +32,7 @@
 
 
 ## 大数据类  
+[大数据公司列表](https://github.com/sennchi/ai/wiki/bigdatacompany)  
 
 ***
 
