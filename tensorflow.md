@@ -19,5 +19,27 @@
 ### Tensorflow安装
 [tensorflow安装手册](https://github.com/sennchi/ai/wiki/tfinstall)   
 
+### TensorBoard  
+[tensorboard github主页](https://github.com/tensorflow/tensorboard)
+* 启动TensorBoard  
+tony:software xdwang$ cd tensorflow/bin/
+tony:bin xdwang$ ls
+tensorboard
+tony:bin xdwang$ ./tensorboard --logdir=/var/app/software/tensorflow/bin/to/logs     
+TensorBoard 0.1.8 at http://tony.local:6006 (Press CTRL+C to quit)
+在浏览器中打开http://tony.local:6006  
+注意：在python程序中需要制定log路径  
+> sess.graph contains the graph definition; that enables the Graph Visualizer.  
+> file_writer = tf.summary.FileWriter('/var/app/software/tensorflow/bin/to/logs', sess.graph)  
+  
+或者在python代码中直接写上    
+
+> tf.app.flags.DEFINE_string('log_dir', os.path.dirname(os.path.abspath(__file__)) + '/logs','Directory where event logs are written to.')  
+> FLAGS = tf.app.flags.FLAGS  
+> if not os.path.isabs(os.path.expanduser(FLAGS.log_dir)):  
+>     raise ValueError('You must assign absolute path for --log_dir')    
+> writer = tf.summary.FileWriter(os.path.expanduser(FLAGS.log_dir), sess.graph)    
+
+
 ### tensorflow教程  
 TensorFlow and Deep Learning without a PhD, Part 1 (Google Cloud Next '17)[youtube视频](https://www.youtube.com/watch?v=u4alGiomYP4)  
