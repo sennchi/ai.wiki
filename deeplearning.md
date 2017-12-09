@@ -75,6 +75,7 @@ tensorflow实现代码例子[(github源码)](https://github.com/astorfi/TensorFl
 ### SVM  
 svm的tensorflow实现代码例子[(Linear SVM github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/2-basics_in_machine_learning/linear_svm)。[(MultiClass Kernel SVM github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/2-basics_in_machine_learning/multiclass_svm)  
 ### 神经网络neural networks  
+使用tensorflow可以很容易的开发一个神经网络模型[(例子详解)](https://www.toptal.com/machine-learning/tensorflow-python-tutorial)。  
 斯坦福nn课程[(web)](http://cs231n.github.io),  
 * 激活函数  
   * softmax激活函数  
