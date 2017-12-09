@@ -1,7 +1,10 @@
-# 卷积神经网络Convolutional Neural Network  
-适合处理图片   
+# 卷积神经网络Convolutional Neural Network(CNNs/ConvNets)  
+适合处理图片。cnn卷积神经网络是对传统神经网络的改进，改进点包括：  
+1，将层之间的全连接改成非全连接，从而降低运算量，也降低过拟合的发生。  
+   
   
-
+### cnn架构  
+[架构描述](http://cs231n.github.io/convolutional-networks/),层有三类：Convolutional Layer, Pooling Layer和Fully-Connected Layer。其典型架构为[INPUT - CONV - RELU - POOL - FC]。  
 ### Convolution卷积  
 ### Max Pooling  
 ### 开源代码  
