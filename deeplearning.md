@@ -62,11 +62,11 @@ Hinton与他的两个研究生，Abdel-rahman Mohamed和George Dahl，展现了�
 
 
 ### 框架技术  
-* [tensorflow](https://github.com/sennchi/ai/wiki/tensorflow)  
+* [Google tensorflow](https://github.com/sennchi/ai/wiki/tensorflow)  
+* [Apple Turi Create](https://github.com/apple/turicreate)  
 * Caffe  
 * Keras    
 * MXNet  
-
 
 ## 三、需求  
 ***
