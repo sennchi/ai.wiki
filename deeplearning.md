@@ -46,6 +46,16 @@ Hinton与他的两个研究生，Abdel-rahman Mohamed和George Dahl，展现了�
 ## 二、技术  
 ***
 
+### 框架技术  
+* [Google tensorflow](https://github.com/sennchi/ai/wiki/tensorflow)  
+* [Apple Turi Create](https://github.com/apple/turicreate)  
+* Caffe  
+* Keras    
+* MXNet 
+
+### 编程语言  
+* [Python](https://github.com/sennchi/ai/wiki/python)  
+
 ### 算法  
 * Perceptron    
 * 多层感知器（MLP）  
@@ -57,16 +67,7 @@ Hinton与他的两个研究生，Abdel-rahman Mohamed和George Dahl，展现了�
   * word2vec  
   * SVM  
 
-### 编程语言  
-* [Python](https://github.com/sennchi/ai/wiki/python)  
-
-
-### 框架技术  
-* [Google tensorflow](https://github.com/sennchi/ai/wiki/tensorflow)  
-* [Apple Turi Create](https://github.com/apple/turicreate)  
-* Caffe  
-* Keras    
-* MXNet  
+ 
 
 ## 三、需求  
 ***
