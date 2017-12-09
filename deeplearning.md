@@ -189,7 +189,16 @@ relu比sigmoid带来更好的训练结果，所以在深度学习的中间层常
 * [Apple Turi Create](https://github.com/apple/turicreate)  
 * Caffe  
 * Keras    
-* MXNet 
+Python  
+MNIST dataset  
+* MXNet  
+* Torch  
+* CNTK  
+微软公司推出 
+* Theano  
+It’s already dead  
+* Chainer  
+* PyTorch  
 
 ### 开源项目  
 [nlp开源项目](https://github.com/sennchi/ai/wiki/nlp)  
