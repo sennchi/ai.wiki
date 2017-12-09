@@ -66,9 +66,12 @@ Hinton与他的两个研究生，Abdel-rahman Mohamed和George Dahl，展现了�
 现代的深度学习其实就是将一些很旧的概念（例如卷积神经网络的池化及卷积层，输入数据的变化）与一些新的关键观点（例如十分高性能的GPU、ReLU神经元、丢弃法等）重新组合，而这点，正是这一点，就是现代深度网络的所有深意了。
 ### [数学基础](https://github.com/sennchi/ai/wiki/mathbasic) 
 ### 线性回归linear regression  
+tensorflow实现代码例子[(github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/2-basics_in_machine_learning/linear_regression)   
+### 逻辑回归Logistic Regression  
+tensorflow实现代码例子[(github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/2-basics_in_machine_learning/logistic_regression)   
 ### 感知机perceptron   
 ### 多层感知器（MLP）  
-### 逻辑回归Logistic Regression  
+tensorflow实现代码例子[(github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/3-neural_networks/multi-layer-perceptron)  
 ### SVM  
 svm的tensorflow实现代码例子[(Linear SVM github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/2-basics_in_machine_learning/linear_svm)。[(MultiClass Kernel SVM github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/2-basics_in_machine_learning/multiclass_svm)  
 ### 神经网络neural networks  
