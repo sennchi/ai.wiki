@@ -18,6 +18,7 @@ Scikit-learn是传统的机器学习库，提供了完整的特征工程工具�
 * TextTeaser  
 python代码[github下载](https://github.com/DataTeaser/textteaser), TextTeaser是用于nlp自动摘要的一个python框架库。其商业支持由DataTeaser提供。  
 * xlrd  
+用于从excel中抽取数据。
 安装方法 tony:~ xdwang$ pip3 install xlrd  
 
 ### 编程语法  
