@@ -1,4 +1,4 @@
-# 卷积神经网络  
+# 卷积神经网络Convolutional Neural Network  
 适合处理图片   
   
 
