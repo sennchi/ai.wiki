@@ -70,7 +70,7 @@ Hinton与他的两个研究生，Abdel-rahman Mohamed和George Dahl，展现了�
 ### 多层感知器（MLP）  
 ### 逻辑回归Logistic Regression  
 ### SVM  
-svm的tensorflow实现代码例子[(github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/2-basics_in_machine_learning/linear_svm)。
+svm的tensorflow实现代码例子[(Linear SVM github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/2-basics_in_machine_learning/linear_svm)。[(MultiClass Kernel SVM github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/2-basics_in_machine_learning/multiclass_svm)  
 ### 神经网络neural networks  
 * 激活函数  
   * softmax激活函数  
