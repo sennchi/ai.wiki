@@ -2,7 +2,32 @@
 
 ## 一、基础理论  
 
-***
+***  
+### 演变历史
+* 1949 Hebb学习规则  
+* 1950 图灵测试  
+* 1957 感知机 （the perceptron）  
+* 1958 线性分类模型  
+* 1967 最近邻算法 kNN  
+* 1981 神经网络反向传播(BP)算法  
+* 1986 决策树ID3算法  
+* 1995 SVM  
+支持向量机可把非线性问题转换成线性问题  
+* 2006 Deep Learning  
+* 2012 LDA, SparseLDA, AliasLDA, LightLDA, WarpLDA  
+* 2013 word2vec    
+* Deep reinforcement learning  
+* 2014 词表示学习方法    
+* 2015 CNN  RNN  LSTM  
+Facebook开源Torch  
+谷歌收购DeepMind  
+AWS开放机器学习服务  
+苹果收购Perceptio  
+谷歌开源TensorFlow  
+IBM开源项目SystemML  
+* 2016 Attention，LSTM with attention  
+* 2017  external memory，Knowledge Graph，one-shot learning  
+
 ### 深度学习发展历史过程  
 * 感知机  
 心理学家弗兰克· 罗森布拉特(Frank Rosenblatt)构想了感知机。  
@@ -134,13 +159,27 @@ Subtopic
 对数损失函数  
 log (Y_模型输出)     
 
-### 深度学习原理  
+### 线性回归linear regression  
+### 感知机perceptron   
+### 多层感知器（MLP）  
+### 逻辑回归Logistic Regression  
+### SVM  
+### 神经网络neural networks  
 * 激活函数  
   * softmax激活函数  
 softmax主要用在深度神经网络的最后一层。  
   * sigmoid激活函数  
   * relu激活函数  
 relu比sigmoid带来更好的训练结果，所以在深度学习的中间层常常使用relu激活函数。为什么relu比sigmoid更好，科学家们也没搞明白，但是实际训练中观察到relu比sigmoid带来了更高的精度。  
+### BP算法  
+### 最近邻回归nearest neighbor regression  
+### k-means Clustering  
+### 卷积神经网络（[CNN](https://github.com/sennchi/ai/wiki/cnn)）  
+### 递归神经网络（[RNN](https://github.com/sennchi/ai/wiki/rnn)） 
+### 长短期记忆网络（LSTM）  
+### 增强学习Reinforcement Learning  
+### 序列-序列模型  
+### word2vec  
 
 ## 二、核心技术  
 ***
@@ -159,15 +198,7 @@ relu比sigmoid带来更好的训练结果，所以在深度学习的中间层常
 * [Python](https://github.com/sennchi/ai/wiki/python)  
 
 ### 算法  
-* Perceptron    
-* 多层感知器（MLP）  
-* 卷积神经网络（[CNN](https://github.com/sennchi/ai/wiki/cnn)）  
-* 递归神经网络（[RNN](https://github.com/sennchi/ai/wiki/rnn)）  
-* 长短期记忆网络（LSTM）  
-* 序列-序列模型  
-* 浅层神经网络  
-  * word2vec  
-  * SVM  
+
 
  
 
