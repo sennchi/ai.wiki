@@ -4,7 +4,7 @@
    
   
 ### cnn架构  
-![cnn架构](http://photo.weibo.com/5718682418/photos/detail/photo_id/4183127617622029/album_id/4175743679614120)
+[cnn架构图](http://photo.weibo.com/5718682418/photos/detail/photo_id/4183127617622029/album_id/4175743679614120)
 [架构描述](http://cs231n.github.io/convolutional-networks/),层有三类：Convolutional Layer, Pooling Layer和Fully-Connected Layer。其典型架构为[INPUT - CONV - RELU - POOL - FC]。  
 ### Convolution卷积  
 ### Max Pooling  
