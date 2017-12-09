@@ -1,6 +1,6 @@
 # 深度学习  
 
-## 一、理论  
+## 一、基础理论  
 
 ***
 ### 深度学习发展历史过程  
@@ -43,15 +43,18 @@ Hinton与他的两个研究生，Abdel-rahman Mohamed和George Dahl，展现了�
 
 
 
-## 二、技术  
+## 二、核心技术  
 ***
 
-### 框架技术  
+### 技术框架  
 * [Google tensorflow](https://github.com/sennchi/ai/wiki/tensorflow)  
 * [Apple Turi Create](https://github.com/apple/turicreate)  
 * Caffe  
 * Keras    
 * MXNet 
+
+### 开源项目  
+[nlp开源项目](https://github.com/sennchi/ai/wiki/nlp)  
 
 ### 编程语言  
 * [Python](https://github.com/sennchi/ai/wiki/python)  
