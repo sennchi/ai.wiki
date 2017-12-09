@@ -46,7 +46,7 @@ Hinton与他的两个研究生，Abdel-rahman Mohamed和George Dahl，展现了�
 softmax主要用在深度神经网络的最后一层。  
   * sigmoid激活函数  
   * relu激活函数  
-relu比sigmoid带来更好的训练结果，所以在深度学习的中间层常常使用relu激活函数。  
+relu比sigmoid带来更好的训练结果，所以在深度学习的中间层常常使用relu激活函数。为什么relu比sigmoid更好，科学家们也没搞明白，但是实际训练中观察到relu比sigmoid带来了更高的精度。  
 
 ## 二、核心技术  
 ***
