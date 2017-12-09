@@ -33,12 +33,18 @@ TensorBoard 0.1.8 at http://tony.local:6006 (Press CTRL+C to quit)
 > file_writer = tf.summary.FileWriter('/var/app/software/tensorflow/bin/to/logs', sess.graph)  
   
 或者在python代码中直接写上    
-
+> from __future__ import print_function  
+> import tensorflow as tf  
+> import os  
 > tf.app.flags.DEFINE_string('log_dir', os.path.dirname(os.path.abspath(__file__)) + '/logs','Directory where event logs are written to.')  
 > FLAGS = tf.app.flags.FLAGS  
 > if not os.path.isabs(os.path.expanduser(FLAGS.log_dir)):  
 >     raise ValueError('You must assign absolute path for --log_dir')    
-> writer = tf.summary.FileWriter(os.path.expanduser(FLAGS.log_dir), sess.graph)    
+> writer = tf.summary.FileWriter(os.path.expanduser(FLAGS.log_dir), sess.graph)   
+
+然后用命令启动tensorboard查看可视化结果  
+> tony:bin xdwang ./tensorboard  --logdir=/Users/xdwang/dl/logs
+TensorBoard 0.1.8 at http://tony.local:6006 (Press CTRL+C to quit) 
 
 
 ### tensorflow教程  
