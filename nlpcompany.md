@@ -10,6 +10,9 @@
 ### 微软NLP
 * [microsoft nlp](https://github.com/sennchi/ai/wiki/microsoft)
 
+### Salesforce NLP
+* [Einstein Language API]()
+
 ### 玻森数据  
 * 演示demo：[演示](http://bosonnlp.com/demo?source=home-banner)  
 
