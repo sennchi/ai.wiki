@@ -145,4 +145,13 @@ fibo.py			test1.py		xianxinghuigui2.py
 /Users/xdwang/dl  
 (tensorflow) tony:dl xdwang$  
 
+### TensorBoard  
+* 启动TensorBoard  
+tony:software xdwang$ cd tensorflow/bin/
+tony:bin xdwang$ ls
+tensorboard
+tony:bin xdwang$ ./tensorboard --logdir=path/to/log-directory   
+TensorBoard 0.1.8 at http://tony.local:6006 (Press CTRL+C to quit)
+在浏览器中打开http://tony.local:6006  
+
 
