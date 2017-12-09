@@ -1,5 +1,5 @@
 # 卷积神经网络Convolutional Neural Network(CNNs/ConvNets)  
-适合处理图片。cnn卷积神经网络是对传统神经网络的改进，改进点包括：  
+cnn主要适合处理图片，近来也有人开始用于nlp自然语言处理[(参考阅读)](http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/)。cnn卷积神经网络是对传统神经网络的改进，改进点包括：  
 1，将层之间的全连接改成非全连接，从而降低运算量，也降低过拟合的发生。  
    
   
@@ -10,6 +10,7 @@
 ### Max Pooling  
 ### 开源代码  
 tensorflow实现cnn实例[(github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/3-neural_networks/convolutional-neural-network)  
+cnn用于文本分类实例[(github源码)](https://github.com/dennybritz/cnn-text-classification-tf)  
 ### 网络课程  
 * 斯坦福大学cnn课程  
 CS231n: Convolutional Neural Networks for Visual Recognition（Spring 2017）[官网](http://cs231n.stanford.edu)  
