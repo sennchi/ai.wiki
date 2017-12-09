@@ -49,3 +49,8 @@ TensorBoard 0.1.8 at http://tony.local:6006 (Press CTRL+C to quit)
 
 ### tensorflow教程  
 TensorFlow and Deep Learning without a PhD, Part 1 (Google Cloud Next '17)[youtube视频](https://www.youtube.com/watch?v=u4alGiomYP4)  
+
+
+### tensorflow开源项目  
+* 人脸识别  
+davidsandberg/facenet[github源码](https://github.com/davidsandberg/facenet)  
