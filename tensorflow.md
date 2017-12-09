@@ -16,5 +16,8 @@
 * 变量(variables)  
 通过变量(variables)来维护状态。  
 
+### Tensorflow安装
+[tensorflow安装手册](https://github.com/sennchi/ai/wiki/tfinstall)   
 
-### [tensorflow安装手册](https://github.com/sennchi/ai/wiki/tfinstall)   
+### tensorflow教程  
+TensorFlow and Deep Learning without a PhD, Part 1 (Google Cloud Next '17)[youtube视频](https://www.youtube.com/watch?v=u4alGiomYP4)  
