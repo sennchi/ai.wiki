@@ -10,3 +10,6 @@
 ### Max Pooling  
 ### 开源代码  
 tensorflow实现cnn实例[(github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/3-neural_networks/convolutional-neural-network)  
+### 网络课程  
+* 斯坦福大学cnn课程  
+CS231n: Convolutional Neural Networks for Visual Recognition（Spring 2017）[官网](http://cs231n.stanford.edu)  
