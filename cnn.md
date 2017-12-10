@@ -1,6 +1,7 @@
 # 卷积神经网络Convolutional Neural Network(CNNs/ConvNets)  
-cnn主要适合处理图片，比如给图片分类、给图片自动打标签、无人驾驶等。近来也有人开始用于nlp自然语言处理[(参考阅读)](http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/)。cnn卷积神经网络是对传统神经网络的改进，改进点包括：  
-1，将层之间的全连接改成非全连接，从而降低运算量，也降低过拟合的发生。  
+cnn主要适合处理图片，比如给图片分类、给图片自动打标签、无人驾驶等。一般2D的cnn用来处理图片，3D的cnn用来处理视频。近来也有人开始用于nlp自然语言处理[(参考阅读)](http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/)。cnn卷积神经网络是对传统神经网络的改进，改进点包括：  
+1，提出卷积层convolutional layers layer和池化层max-pooling layer，替代全连层。
+2，将层之间的全连接改成非全连接，从而降低运算量，也降低过拟合的发生。  
    
   
 ### cnn架构  
@@ -8,9 +9,13 @@ cnn主要适合处理图片，比如给图片分类、给图片自动打标签�
 [架构详细分析](http://cs231n.github.io/convolutional-networks/)，cnn的层有三类：Convolutional Layer, Pooling Layer和Fully-Connected Layer。其典型架构为[INPUT - CONV - RELU - POOL - FC]。  
 
 ### Convolution卷积  
-如何理解卷积的概念，可以参照[(这儿)](http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/)。  
+如何理解卷积的概念，可以参照[(这儿)](http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/)。更详细更深入的解释卷积参照[Chris Olah’s post on the topic](http://colah.github.io/posts/2014-07-Understanding-Convolutions/)。卷积可以用来作图片模糊处理、探测图片边缘。   
 * kernel, filter, or feature detector  
 用于卷积时的[移动窗口](http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/)。   
+
+### convolutional layers layer    
+
+### max-pooling layer    
 
 ### Max Pooling  
 
