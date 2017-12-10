@@ -13,15 +13,16 @@ cnn的原理详细介绍参见[(colah's blog)](http://colah.github.io/posts/2014
 如何理解卷积的概念，可以参照[(这儿)](http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/)。更详细更深入的解释卷积参照[Chris Olah’s post on the topic](http://colah.github.io/posts/2014-07-Understanding-Convolutions/)。卷积可以用来作图片模糊处理、探测图片边缘。   
 * kernel, filter, or feature detector  
 用于卷积时的[移动窗口](http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/)。   
+* convolutional layers layer    
+* activation functions  
+cnn卷积层的激活函数通常用ReLU或tanh。    
 
-### convolutional layers layer    
-
-### max-pooling layer    
-
-### Max Pooling  
+### 池化Max Pooling  
+* max-pooling layer    
+ 
 
 ### cnn for nlp  
-cnn可以用于nlp自然语言处理，包括文本分类、情感分析、垃圾邮件监测、主题分类等。cnn for nlp的原理参见[Understanding Convolutional Neural Networks for NLP](http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/)。  
+cnn可以用于nlp自然语言处理，包括文本分类、情感分析、垃圾邮件监测、主题分类、关系抽取、信息抽取、信息推荐、等。cnn for nlp的原理参见[Understanding Convolutional Neural Networks for NLP](http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/)。  
 
 ### 开源代码  
 tensorflow实现cnn实例[(github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/3-neural_networks/convolutional-neural-network)  
