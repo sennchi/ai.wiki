@@ -65,33 +65,14 @@ Hinton与他的两个研究生，Abdel-rahman Mohamed和George Dahl，展现了�
 深度学习=许多训练数据+并行计算+规模化、灵巧的的算法  
 现代的深度学习其实就是将一些很旧的概念（例如卷积神经网络的池化及卷积层，输入数据的变化）与一些新的关键观点（例如十分高性能的GPU、ReLU神经元、丢弃法等）重新组合，而这点，正是这一点，就是现代深度网络的所有深意了。
 ### [数学基础](https://github.com/sennchi/ai/wiki/mathbasic) 
-### 线性回归linear regression  
-tensorflow实现代码例子[(github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/2-basics_in_machine_learning/linear_regression)   
-### 逻辑回归Logistic Regression  
-tensorflow实现代码例子[(github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/2-basics_in_machine_learning/logistic_regression)   
-### 感知机perceptron   
-### 多层感知器（MLP）  
-tensorflow实现代码例子[(github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/3-neural_networks/multi-layer-perceptron)  
-### SVM  
-svm的tensorflow实现代码例子[(Linear SVM github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/2-basics_in_machine_learning/linear_svm)。[(MultiClass Kernel SVM github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/2-basics_in_machine_learning/multiclass_svm)  
-### 神经网络neural networks  
-使用tensorflow可以很容易的开发一个神经网络模型[(例子详解)](https://www.toptal.com/machine-learning/tensorflow-python-tutorial)。  
-斯坦福nn课程[(web)](http://cs231n.github.io),  
+
 * 激活函数  
   * softmax激活函数  
 softmax主要用在深度神经网络的最后一层。  
   * sigmoid激活函数  
   * relu激活函数  
 relu比sigmoid带来更好的训练结果，所以在深度学习的中间层常常使用relu激活函数。为什么relu比sigmoid更好，科学家们也没搞明白，但是实际训练中观察到relu比sigmoid带来了更高的精度。  
-### BP算法  
-### 最近邻回归nearest neighbor regression  
-### k-means Clustering  
-### 卷积神经网络（[CNN](https://github.com/sennchi/ai/wiki/cnn)）  
-### 递归神经网络（[RNN](https://github.com/sennchi/ai/wiki/rnn)） 
-### 长短期记忆网络（LSTM）  
-### 增强学习Reinforcement Learning  
-### 序列-序列模型  
-### word2vec  
+
 
 ## 二、核心技术  
 ***
@@ -112,16 +93,36 @@ It’s already dead
 * Chainer  
 * PyTorch  
 
+### 核心算法  
+* 线性回归linear regression  
+tensorflow实现代码例子[(github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/2-basics_in_machine_learning/linear_regression)   
+* 逻辑回归Logistic Regression  
+tensorflow实现代码例子[(github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/2-basics_in_machine_learning/logistic_regression)   
+* 感知机perceptron   
+* 多层感知器（MLP）  
+tensorflow实现代码例子[(github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/3-neural_networks/multi-layer-perceptron)  
+* SVM  
+svm的tensorflow实现代码例子[(Linear SVM github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/2-basics_in_machine_learning/linear_svm)。[(MultiClass Kernel SVM github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/2-basics_in_machine_learning/multiclass_svm)  
+* 神经网络neural networks  
+使用tensorflow可以很容易的开发一个神经网络模型[(例子详解)](https://www.toptal.com/machine-learning/tensorflow-python-tutorial)。  
+斯坦福nn课程[(web)](http://cs231n.github.io),  
+* BP算法  
+* 最近邻回归nearest neighbor regression  
+* k-means Clustering  
+* 卷积神经网络（[CNN](https://github.com/sennchi/ai/wiki/cnn)）  
+* 递归神经网络（[RNN](https://github.com/sennchi/ai/wiki/rnn)） 
+* 长短期记忆网络（LSTM）  
+* 增强学习Reinforcement Learning  
+* 序列-序列模型  
+* word2vec  
+ 
 ### 开源项目  
 [nlp开源项目](https://github.com/sennchi/ai/wiki/nlp)  
 
 ### 编程语言  
 * [Python](https://github.com/sennchi/ai/wiki/python)  
 
-### 算法  
 
-
- 
 
 ## 三、需求  
 ***
