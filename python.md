@@ -21,7 +21,16 @@ python代码[github下载](https://github.com/DataTeaser/textteaser), TextTeaser
 用于从excel中抽取数据。
 安装方法 tony:~ xdwang$ pip3 install xlrd  
 
-### 编程语法  
+### 精编教程  
+* 变量  
+var_float=1.23  
+var_bool=True  
+var_int=2
+* 注释  
+单行主使用#，多行注释使用两个三引号"""把块括起来。  
+* 数学计算  
+加法+,减法-,求密**,除法/,求模%,
+
 * 内置数据类型  
 Python中的变量不需要声明。每个变量在使用前都必须赋值，变量赋值以后该变量才会被创建。python内置
 数据类型包括
