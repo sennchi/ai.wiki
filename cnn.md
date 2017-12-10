@@ -19,7 +19,8 @@ cnn卷积层的激活函数通常用ReLU或tanh。
 
 ### 池化Max Pooling  
 * max-pooling layer    
- 
+### Fully-Connected Layer  
+也叫softmax layer，最后一层通常选用softmax激活函数。
 
 ### CNN for NLP  
 cnn可以用于nlp自然语言处理，包括文本分类、情感分析、垃圾邮件监测、主题分类、关系抽取、信息抽取、信息推荐、等。cnn for nlp的原理参见[Understanding Convolutional Neural Networks for NLP](http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/)。  
