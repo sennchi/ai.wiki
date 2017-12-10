@@ -20,6 +20,9 @@ cnn的原理详细介绍参见[(colah's blog)](http://colah.github.io/posts/2014
 
 ### Max Pooling  
 
+### cnn for nlp  
+cnn可以用于nlp自然语言处理，包括文本分类、情感分析、垃圾邮件监测、主题分类等。cnn for nlp的原理参见[Understanding Convolutional Neural Networks for NLP](http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/)。  
+
 ### 开源代码  
 tensorflow实现cnn实例[(github源码)](https://github.com/astorfi/TensorFlow-World/tree/master/codes/3-neural_networks/convolutional-neural-network)  
 cnn用于文本分类实例[(github源码)](https://github.com/dennybritz/cnn-text-classification-tf)  
