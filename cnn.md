@@ -1,5 +1,5 @@
 # 卷积神经网络Convolutional Neural Network(CNNs/ConvNets)  
-cnn主要适合处理图片，近来也有人开始用于nlp自然语言处理[(参考阅读)](http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/)。cnn卷积神经网络是对传统神经网络的改进，改进点包括：  
+cnn主要适合处理图片，比如给图片分类、给图片自动打标签、无人驾驶等。近来也有人开始用于nlp自然语言处理[(参考阅读)](http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/)。cnn卷积神经网络是对传统神经网络的改进，改进点包括：  
 1，将层之间的全连接改成非全连接，从而降低运算量，也降低过拟合的发生。  
    
   
