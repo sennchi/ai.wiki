@@ -35,13 +35,13 @@ var_int=2
 'Alpha'  
 "Bravo"  
 str(3)   
-字符串方法  
+字符串方法：  
 len("Charlie")  
 "Delta".upper()  
 "Echo".lower()  
-打印字符串  
+打印字符串：  
 print "Foxtrot"  
-高级打印字符串    
+高级打印字符串：    
 g = "Golf"  
 h = "Hotel"  
 print "%s, %s" % (g, h)  
