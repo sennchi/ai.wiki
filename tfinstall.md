@@ -147,20 +147,20 @@ fibo.py			test1.py		xianxinghuigui2.py
 
 
 ### tensorflow和intellij ieda集成设置
-在intellij中集成tensorflow的步骤：
-1，安装tensorflow3
-2，安装intellij idea
-3，在intellij idea中创建一个工程，在工程的 中指定Python SDK home path：/var/app/software/tensorflow/bin/python3.6
-注：如果不知道tensorflow路径，可以写如下代码
-(tensorflow) tony:~ xdwang$ python3
-import tensorflow as tf
-tf.__version__
-'1.3.0'
-tf.__path__
-['/var/app/software/tensorflow/lib/python3.6/site-packages/tensorflow']
+在intellij中集成tensorflow的步骤：  
+1，安装tensorflow3  
+2，安装intellij idea  
+3，在intellij idea中创建一个工程，在工程的 中指定Python SDK home path：/var/app/software/tensorflow/bin/python3.6  
+注：如果不知道tensorflow路径，可以写如下代码  
+(tensorflow) tony:~ xdwang$ python3  
+import tensorflow as tf  
+tf.__version__  
+'1.3.0'  
+tf.__path__  
+['/var/app/software/tensorflow/lib/python3.6/site-packages/tensorflow']  
 
-4，写一段测试代码试一下是否好使
-import tensorflow as tf
-hello=tf.constant('helloword')
-sess=tf.Session()
-print(sess.run(hello))
+4，写一段测试代码试一下是否好使  
+import tensorflow as tf  
+hello=tf.constant('helloword')  
+sess=tf.Session()  
+print(sess.run(hello))  
