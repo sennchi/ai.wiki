@@ -77,3 +77,26 @@ TensorFlow and Deep Learning without a PhD, Part 1 (Google Cloud Next '17)[youtu
 davidsandberg/facenet：[github源码](https://github.com/davidsandberg/facenet)  
 * 文本分类  
 dennybritz/cnn-text-classification-tf：[github源码](https://github.com/dennybritz/cnn-text-classification-tf)  
+
+### 小练习  
+* 练习1：使用tensorflow和matplotlib进行图像变化处理，并用tensorboard观察图  
+`from __future__ import print_function`  
+`import tensorflow as tf`  
+`import matplotlib.image as img`  
+`import matplotlib.pyplot as plot`  
+`import os`  
+`tf.app.flags.DEFINE_string('log_dir', os.path.dirname(os.path.abspath('/var/app/software/tensorflow/bin/to/logs')) ,'Directory where event logs are written to.')`  
+`FLAGS = tf.app.flags.FLAGS`  
+`if not os.path.isabs(os.path.expanduser(FLAGS.log_dir)):`  
+    `raise ValueError('You must assign absolute path for --log_dir')`  
+`myfile = "abc.png"`  
+`myimage = img.imread(myfile)`  
+`image = tf.Variable(myimage,name='image')`  
+`vars = tf.global_variables_initializer()`  
+`sess = tf.Session()`  
+`flipped = tf.transpose(image, perm=[1,0,2])`  
+`sess.run(vars)`  
+`result=sess.run(flipped)`  
+`writer = tf.summary.FileWriter(os.path.expanduser(FLAGS.log_dir), sess.graph)`  
+`plot.imshow(result)`  
+`plot.show()`  
