@@ -19,6 +19,27 @@
 ### Tensorflow安装
 [tensorflow安装手册](https://github.com/sennchi/ai/wiki/tfinstall)   
 
+### Tensorflow和matplotlib集成  
+matplotlib跨越tensorflow虚拟环境的问题  
+注意：在tensorflow虚拟环境的python3中使用matplotlib是需要修改配置文件 ~/.bash_profile，增加如下  
+function fwpython3 {  
+if ! -z "$VIRTUAL_ENV"; then  
+PYTHONHOME=$VIRTUAL_ENV /usr/local/bin/python3 "$@"  
+else  
+/usr/local/bin/python3 "$@"  
+fi  
+}  
+然后在tensorflow虚拟环境下运行fwpython3  
+tony:data xdwang$ source /var/app/software/tensorflow/bin/activate  
+(tensorflow) tony:data xdwang$ fwpython3 test1.py  
+test1.py的代码如下：  
+import matplotlib.image as img  
+import matplotlib.pyplot as plot  
+myfile = "abc.png"  
+myimage = img.imread(myfile)  
+plot.imshow(myimage)  
+plot.show()  
+
 ### TensorBoard  
 [tensorboard github主页](https://github.com/tensorflow/tensorboard)
 * 启动TensorBoard  
