@@ -64,8 +64,8 @@ TensorBoard 0.1.8 at http://tony.local:6006 (Press CTRL+C to quit)
 > writer = tf.summary.FileWriter(os.path.expanduser(FLAGS.log_dir), sess.graph)   
 
 然后用命令启动tensorboard查看可视化结果  
-> tony:bin xdwang ./tensorboard  --logdir=/Users/xdwang/dl/logs
-TensorBoard 0.1.8 at http://tony.local:6006 (Press CTRL+C to quit) 
+> tony:bin xdwang ./tensorboard  --logdir=/var/app/software/tensorflow/bin/to/logs   
+TensorBoard 0.1.8 at http://tony.local:6006 (Press CTRL+C to quit)   
 
 
 ### tensorflow教程  
