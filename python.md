@@ -14,7 +14,19 @@ NumPy是一个科学计算库。
 Scikit-learn是传统的机器学习库，提供了完整的特征工程工具，比如归一化、one-hot编码，实现了很多经典机器学习算法，如线性回归、决策树、各种Boost、SVM、神经网络，并封装成为类库模块，运行于CPU，最后还有交叉验证等评估工具。如果是深度学习框架请选用tensorflow。
 * Matplotlib  
 [官网](http://matplotlib.org)pyplot模块提供一个MATLAB-lik接口。  
-安装方法 tony:~ xdwang$ pip3 install matplotlib 
+  * 安装方法1  
+ tony:~ xdwang$ pip3 install matplotlib   
+  * 安装方法2：  
+git clone https://github.com/matplotlib/matplotlib  
+cd matplotlib  
+python3 -mpip install .  
+  * 安装方法3：  
+在tensorflow中安装matplotlib的方法  
+git clone https://github.com/matplotlib/matplotlib  
+cd matplotlib   
+source /var/app/software/tensorflow/bin/activate  
+python3 -mpip install .    
+
 * TextTeaser  
 python代码[github下载](https://github.com/DataTeaser/textteaser), TextTeaser是用于nlp自动摘要的一个python框架库。其商业支持由DataTeaser提供。  
 * xlrd  
