@@ -83,13 +83,17 @@ relu比sigmoid带来更好的训练结果，所以在深度学习的中间层常
 Python  
 MNIST dataset  
 * MXNet  
+MxNet被Amazon和很多IT公司支持。  
 * Torch  
 * CNTK  
 微软公司推出 
+* BigDL
+Intel的BigDL另辟蹊径，在CPU上优化深度学习，而且和Spark无缝集成，看起来对于已经使用云计算和大数据工具的公司来说吸引力还是有的。
 * Theano  
 It’s already dead  
 * Chainer  
 * PyTorch  
+Facebook的PyTorch口碑还不错。  
 * Computational Network  
 * [Google tensorflow](https://github.com/sennchi/ai/wiki/tensorflow)  
 tensorflow从其他框架的每一个中都吸取了一些feature和设计思想。根据进化论的观点，tensorflow更能适应当前的需求。一种设计的产生是和它的需求紧紧相关的，tensorflow的设计可能会有很多人想到，但tensorflow却只能由google设计和实现，因为需求。而tensorflow的产生也是google大一统移动和PC和Server的战略需求。  
