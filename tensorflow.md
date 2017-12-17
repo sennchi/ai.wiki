@@ -44,16 +44,62 @@ TF的图中的边分为两种：
 ### Partial Execution(局部执行)  
 TF支持部分执行，对于多输出的TF图，可能用户只想获取一个输出，此时可以指定需要的输入(feed)和输出(fetch)值。然后TF会自动计算该输出的依赖，然后只计算必要的部分。  
 
-## tensorflow开发API  
+# tensorflow代码结构 
+[github源代码](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/python) 
+* tensorflow/python/  
+  * client 
+  * data 
+  * debug
+  * eager
+  * estimator  
+    * canned  
+      * __init__.py
+      * baseline.py
+      * baseline_test.py
+      * dnn.py
+      * dnn_linear_combined.py
+      * dnn_linear_combined_test.py
+      * dnn_test.py
+      * dnn_testing_utils.py
+      * head.py
+      * head_test.py
+      * linear.py
+      * linear_test.py
+      * linear_testing_utils.py
+      * metric_keys.py
+      * optimizers.py
+      * optimizers_test.py
+      * parsing_utils.py
+      * parsing_utils_test.py
+      * prediction_keys.py  
+    * export  
+    * inputs  
+  * feature_column
+  * framework
+  * grappler
+  * keras
+  * kernel_tests
+  * layers
+  * lib
+  * ops
+  * platform
+  * profiler
+  * saved_model
+  * summary
+  * tools
+  * training
+  * user_ops
+
+# tensorflow开发API  
 [API官方手册英文版-需翻墙](https://www.tensorflow.org/api_docs/python/tf)  
 [API官方手册中文版](http://www.tensorfly.cn/tfdoc/api_docs/index.html)  
 [笔记](https://github.com/sennchi/ai/wiki/tensorflowapi)  
 
 
-## Tensorflow安装
+# Tensorflow安装
 [tensorflow安装手册](https://github.com/sennchi/ai/wiki/tfinstall)   
 
-## Tensorflow和matplotlib集成  
+# Tensorflow和matplotlib集成  
 matplotlib跨越tensorflow虚拟环境的问题  
 注意：在tensorflow虚拟环境的python3中使用matplotlib是需要修改配置文件 ~/.bash_profile，增加如下  
 function fwpython3 {  
@@ -74,7 +120,7 @@ myimage = img.imread(myfile)
 plot.imshow(myimage)  
 plot.show()  
 
-## TensorBoard  
+# TensorBoard  
 [tensorboard github主页](https://github.com/tensorflow/tensorboard)
 * 启动TensorBoard  
 tony:software xdwang$ cd tensorflow/bin/
@@ -102,17 +148,17 @@ TensorBoard 0.1.8 at http://tony.local:6006 (Press CTRL+C to quit)
 TensorBoard 0.1.8 at http://tony.local:6006 (Press CTRL+C to quit)   
 
 
-## tensorflow教程  
+# tensorflow教程  
 TensorFlow and Deep Learning without a PhD, Part 1 (Google Cloud Next '17)[youtube视频](https://www.youtube.com/watch?v=u4alGiomYP4)  
 
 
-## tensorflow开源项目  
+# tensorflow开源项目  
 * 人脸识别  
 davidsandberg/facenet：[github源码](https://github.com/davidsandberg/facenet)  
 * 文本分类  
 dennybritz/cnn-text-classification-tf：[github源码](https://github.com/dennybritz/cnn-text-classification-tf)  
 
-## 小练习  
+# 小练习  
 * 练习1：使用tensorflow和matplotlib进行图像变化处理，并用tensorboard观察图  
 `from __future__ import print_function`  
 `import tensorflow as tf`  
