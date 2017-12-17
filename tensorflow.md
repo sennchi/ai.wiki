@@ -1,8 +1,7 @@
 # tensorflow   
 
 [tensorflow GitHub](https://github.com/tensorflow)  
-
-### 概念  
+## 架构    
 * 图(graphs)  
 使用图(graphs)来表示计算。  
 * 会话(Session)  
@@ -16,10 +15,16 @@
 * 变量(variables)  
 通过变量(variables)来维护状态。  
 
-### Tensorflow安装
+## tensorflow开发API  
+[API官方手册英文版-需翻墙](https://www.tensorflow.org/api_docs/python/tf)  
+[API官方手册中文版](http://www.tensorfly.cn/tfdoc/api_docs/index.html)  
+[笔记](https://github.com/sennchi/ai/wiki/tensorflowapi)  
+
+
+## Tensorflow安装
 [tensorflow安装手册](https://github.com/sennchi/ai/wiki/tfinstall)   
 
-### Tensorflow和matplotlib集成  
+## Tensorflow和matplotlib集成  
 matplotlib跨越tensorflow虚拟环境的问题  
 注意：在tensorflow虚拟环境的python3中使用matplotlib是需要修改配置文件 ~/.bash_profile，增加如下  
 function fwpython3 {  
@@ -40,7 +45,7 @@ myimage = img.imread(myfile)
 plot.imshow(myimage)  
 plot.show()  
 
-### TensorBoard  
+## TensorBoard  
 [tensorboard github主页](https://github.com/tensorflow/tensorboard)
 * 启动TensorBoard  
 tony:software xdwang$ cd tensorflow/bin/
@@ -68,21 +73,17 @@ TensorBoard 0.1.8 at http://tony.local:6006 (Press CTRL+C to quit)
 TensorBoard 0.1.8 at http://tony.local:6006 (Press CTRL+C to quit)   
 
 
-### tensorflow教程  
+## tensorflow教程  
 TensorFlow and Deep Learning without a PhD, Part 1 (Google Cloud Next '17)[youtube视频](https://www.youtube.com/watch?v=u4alGiomYP4)  
 
-### tensorflow开发API  
-[API官方手册英文版-需翻墙](https://www.tensorflow.org/api_docs/python/tf)  
-[API官方手册中文版](http://www.tensorfly.cn/tfdoc/api_docs/index.html)  
-[笔记](https://github.com/sennchi/ai/wiki/tensorflowapi)  
 
-### tensorflow开源项目  
+## tensorflow开源项目  
 * 人脸识别  
 davidsandberg/facenet：[github源码](https://github.com/davidsandberg/facenet)  
 * 文本分类  
 dennybritz/cnn-text-classification-tf：[github源码](https://github.com/dennybritz/cnn-text-classification-tf)  
 
-### 小练习  
+## 小练习  
 * 练习1：使用tensorflow和matplotlib进行图像变化处理，并用tensorboard观察图  
 `from __future__ import print_function`  
 `import tensorflow as tf`  
