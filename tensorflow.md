@@ -1,6 +1,9 @@
 tensorflow   
 
-[tensorflow GitHub](https://github.com/tensorflow)  
+tensorflow Github官网: [https://github.com/tensorflow](https://github.com/tensorflow)    
+tensorflow 正式官网-需翻墙: [https://www.tensorflow.org](https://www.tensorflow.org)  
+tensorflow 中国社区: [http://www.tensorfly.cn](http://www.tensorfly.cn)   
+
 # 架构    
 ## 整体架构  
 tensorflow系统架构图  
