@@ -63,7 +63,7 @@ TF支持部分执行，对于多输出的TF图，可能用户只想获取一个�
 
 # tensorflow开发手册  
 [API官方手册英文版-需翻墙](https://www.tensorflow.org/api_docs/python/tf)  
-[API官方手册英文版-github版](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/docs_src) 
+[API官方手册英文版-github版](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/docs_src)   
 [API官方手册中文版](http://www.tensorfly.cn/tfdoc/api_docs/index.html)  
 [tensorflowAPI分析-笔记](https://github.com/sennchi/ai/wiki/tensorflowapi)  
 
