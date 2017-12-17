@@ -48,6 +48,7 @@ TF的图中的边分为两种：
 形状用元组表示(x3,x2,x1),最右边的是低维  
 ![shape](http://wx1.sinaimg.cn/mw690/006f10xcly1fmjtuk99v5j30o40koac7.jpg)
 ### Type（数据类型）  
+一个张量tensor中包含的元素类型都是相通的。  
 ### Partial Execution(局部执行)  
 TF支持部分执行，对于多输出的TF图，可能用户只想获取一个输出，此时可以指定需要的输入(feed)和输出(fetch)值。然后TF会自动计算该输出的依赖，然后只计算必要的部分。  
 ### 数据集（Datasets）  
