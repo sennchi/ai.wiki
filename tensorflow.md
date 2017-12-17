@@ -59,6 +59,7 @@ TF支持部分执行，对于多输出的TF图，可能用户只想获取一个�
 [github源代码](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/python)   
 [源代码分析](https://github.com/sennchi/ai/wiki/tensorflowsrc)  
 
+
 # tensorflow开发API  
 [API官方手册英文版-需翻墙](https://www.tensorflow.org/api_docs/python/tf)  
 [API官方手册中文版](http://www.tensorfly.cn/tfdoc/api_docs/index.html)  
@@ -118,6 +119,7 @@ TensorBoard 0.1.8 at http://tony.local:6006 (Press CTRL+C to quit)
 
 
 # tensorflow教程  
+[代码帮助文档github](https://github.com/tensorflow/tensorflow/tree/227fc9f811eee28a2f1471aac4933f312c21479b/tensorflow/docs_src/api_guides/python)    
 TensorFlow and Deep Learning without a PhD, Part 1 (Google Cloud Next '17)[youtube视频](https://www.youtube.com/watch?v=u4alGiomYP4)    
 [2017谷歌云大会上的教程](https://zhuanlan.zhihu.com/p/25735631)  
 
