@@ -125,6 +125,8 @@ TensorFlow and Deep Learning without a PhD, Part 1 (Google Cloud Next '17)[youtu
 
 
 # tensorflow开源项目  
+* tensorflow官方代码例子  
+[github源码](https://github.com/tensorflow/tensorflow/tree/48be6a56d5c49d019ca049f8c48b2df597594343/tensorflow/examples)    
 * 人脸识别  
 davidsandberg/facenet：[github源码](https://github.com/davidsandberg/facenet)  
 * 文本分类  
