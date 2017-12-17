@@ -110,7 +110,35 @@ tensorflow的调试工具TFBDG。
     * lookup_ops.py
     * math_grad.py
     * math_grad_test.py
-    * math_ops.py
+    * math_ops.py  
+低等数学
+tf.scalar_mul(scalar,x) 求x的scalar倍  
+tf.abs(x,name=None) 求x的绝对值  
+tf.negative(x,name=None) 求x的负数  
+tf.sign(x,name=None) 求x的符号  
+tf.reciprocal(x,name=None) 求x的倒数  
+tf.square(x,name=None) 求x的平方  
+tf.round(x,name=None) 求离x最近的整数，若有两值，取偶数。  
+tf.sqrt(x,name=None) 求x的平方根  
+tf.rsqrt(x,name=None) 求（x的平方根）的倒数  
+tf.exp(x,name=None) 求e的x次幂  
+tf.expm1(x,name=None) 求（e的x次幂）减1  
+tf.log(x,name=None) 求x的自然对数  
+tf.log1p(x,name=None) 求x加1的自然对数  
+tf.ceil(x,name=None) 求比x大的最小整数  
+tf.floor(x,name=None)求比x小的最大整数  
+tf.cos(x,name=None)求cos(x)  
+tf.sin(x,name=None)求sin(x)  
+tf.lbeta(x,name=None)求ln(|Beta(x)|)    
+tf.tan(x,name=None) 求tan  
+tf.acos(x,name=None) 求acos  
+tf.asin(x,name=None) 求asin  
+tf.atan(x,name=None) 求atan  
+tf.lgamma(x,name=None)求ln(gamma(x))  
+tf.digamma(x,name=None)求lgamma的导数  
+tf.erf(x,name=None) 计算高斯误差  
+tf.erfc(x,name=None) 计算1-高斯误差  
+tf.rint(x,name=None) 计算离x最近的整数，若为中间值，取偶数值。  
     * math_ops_test.py
     * matmul_benchmark.py
     * matmul_benchmark_test.py
@@ -168,4 +196,3 @@ tensorflow的调试工具TFBDG。
   * tools
   * training
   * user_ops
-
