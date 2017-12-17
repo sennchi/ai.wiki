@@ -1,7 +1,28 @@
-# tensorflow   
+tensorflow   
 
 [tensorflow GitHub](https://github.com/tensorflow)  
-## 架构    
+# 架构    
+## 整体架构  
+
+## 核心组件  
+### 算子(operation)  
+* element-wise mathematical operations  
+Add,Sub,Mul, div, exp, log, greater, less,equal,  
+* Array operations   
+Concat, slice, split, constant, rank, shape, shuffle,    
+* Matrix operations  
+Matmul,matrixinverse,MatrixDeterminant  
+* Stateful operations  
+Variable, assign, AssignADD  
+* neural-net building blocks  
+Softmax,Sigmoid,ReLU, Convolution2D, MaxPool,  
+* Checkpointing operations  
+Save,Restore  
+* Queue and synchronization operations  
+Enqueue,Dequeue,Mutex acquire,MutexRelease,  
+* Control flow operations  
+Merge, switch,enter,leave,nextlteration  
+
 * 图(graphs)  
 使用图(graphs)来表示计算。  
 * 会话(Session)  
