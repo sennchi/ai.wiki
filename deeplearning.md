@@ -78,8 +78,6 @@ relu比sigmoid带来更好的训练结果，所以在深度学习的中间层常
 ***
 
 ### 技术框架  
-* [Google tensorflow](https://github.com/sennchi/ai/wiki/tensorflow)  
-* [Apple Turi Create](https://github.com/apple/turicreate)  
 * Caffe  
 * Keras    
 Python  
@@ -92,6 +90,11 @@ MNIST dataset
 It’s already dead  
 * Chainer  
 * PyTorch  
+* Computational Network  
+* [Google tensorflow](https://github.com/sennchi/ai/wiki/tensorflow)  
+tensorflow从其他框架的每一个中都吸取了一些feature和设计思想。根据进化论的观点，tensorflow更能适应当前的需求。一种设计的产生是和它的需求紧紧相关的，tensorflow的设计可能会有很多人想到，但tensorflow却只能由google设计和实现，因为需求。而tensorflow的产生也是google大一统移动和PC和Server的战略需求。  
+* [Apple Turi Create](https://github.com/apple/turicreate)  
+
 
 ### 核心算法  
 * 线性回归linear regression  
