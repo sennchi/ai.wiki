@@ -3,7 +3,7 @@ tensorflow
 [tensorflow GitHub](https://github.com/tensorflow)  
 # 架构    
 ## 整体架构  
-![tensorflow架构图](http://photo.weibo.com/5718682418/photos/detail/photo_id/4185929957954095/album_id/4185929840511885)
+![tensorflow架构图](http://wx3.sinaimg.cn/mw690/006f10xcly1fmjoiyhkafj31kw0ux7cr.jpg)
 ## 核心组件  
 ### 算子(operation)  
 * element-wise mathematical operations  
