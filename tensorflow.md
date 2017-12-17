@@ -71,6 +71,10 @@ TensorBoard 0.1.8 at http://tony.local:6006 (Press CTRL+C to quit)
 ### tensorflow教程  
 TensorFlow and Deep Learning without a PhD, Part 1 (Google Cloud Next '17)[youtube视频](https://www.youtube.com/watch?v=u4alGiomYP4)  
 
+### tensorflow开发API  
+[API官方手册英文版-需翻墙](https://www.tensorflow.org/api_docs/python/tf)  
+[API官方手册中文版](http://www.tensorfly.cn/tfdoc/api_docs/index.html)  
+[笔记](https://github.com/sennchi/ai/wiki/tensorflowapi)  
 
 ### tensorflow开源项目  
 * 人脸识别  
