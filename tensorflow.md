@@ -118,7 +118,8 @@ TensorBoard 0.1.8 at http://tony.local:6006 (Press CTRL+C to quit)
 
 
 # tensorflow教程  
-TensorFlow and Deep Learning without a PhD, Part 1 (Google Cloud Next '17)[youtube视频](https://www.youtube.com/watch?v=u4alGiomYP4)  
+TensorFlow and Deep Learning without a PhD, Part 1 (Google Cloud Next '17)[youtube视频](https://www.youtube.com/watch?v=u4alGiomYP4)    
+[2017谷歌云大会上的教程](https://zhuanlan.zhihu.com/p/25735631)  
 
 
 # tensorflow开源项目  
