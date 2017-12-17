@@ -22,19 +22,26 @@ Save,Restore
 Enqueue,Dequeue,Mutex acquire,MutexRelease,  
 * Control flow operations  
 Merge, switch,enter,leave,nextlteration  
-
-* 图(graphs)  
-使用图(graphs)来表示计算。  
-* 会话(Session)  
-在会话(Session)中执行图。  
-* 张量(Tensors)  
+### 核(kernel)
+TF中还有一个概念是kernel，kernel是operation在某种设备上的具体实现。TF的库通过注册机制来定义op和kernel，所以可以通过链接一个其他的库来进行kernel和op的扩展.  
+### 边(edge)  
+TF的图中的边分为两种：  
+正常边，正常边上可以流动数据，即正常边就是tensor。  
+特殊边，又称作控制依赖，(control dependencies)。    
+### 会话(Session)  
+客户端使用会话来和TF系统交互，一般的模式是，建立会话，此时会生成一张空图；在会话中添加（操作）节点和边（张量），形成一张图，然后执行。  
+### 变量(Variables)
+机器学习算法都会有参数，而参数的状态是需要保存的。而参数是在图中有其固定的位置的，不能像普通数据那样正常流动。因而，TF中将Variables实现为一个特殊的算子，该算子会返回它所保存的可变tensor的句柄。   
+### 图(graphs)  
+使用图(graphs)来表示计算。    
+### 张量(Tensors)  
 使用张量(tensors)来代表数据。Tensors张量可以理解成多维数组。  
 0维的张量叫标量scalar，就是一个数字。  
 1维的张量叫向量vector，就是一条线。  
 2维的张量叫矩阵matrix，就是一个面。  
 3维及以上叫张量tensors，就是一个体或者多维空间。  
-* 变量(variables)  
-通过变量(variables)来维护状态。  
+### Partial Execution(局部执行)  
+TF支持部分执行，对于多输出的TF图，可能用户只想获取一个输出，此时可以指定需要的输入(feed)和输出(fetch)值。然后TF会自动计算该输出的依赖，然后只计算必要的部分。  
 
 ## tensorflow开发API  
 [API官方手册英文版-需翻墙](https://www.tensorflow.org/api_docs/python/tf)  
