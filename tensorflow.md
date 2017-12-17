@@ -52,7 +52,13 @@ TF支持部分执行，对于多输出的TF图，可能用户只想获取一个�
 [github源代码](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/python) 
 * tensorflow/python/  
   * client 
-  * data 
+  * data   
+    * kernel_tests  
+    * ops  
+      * dataset_ops.py  
+      * iterator_ops.py  
+      * readers.py  
+    * util  
   * debug  
 tensorflow的调试工具TFBDG。  
   * eager
