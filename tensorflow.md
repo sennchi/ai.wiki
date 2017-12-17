@@ -56,7 +56,7 @@ TF支持部分执行，对于多输出的TF图，可能用户只想获取一个�
 一种创建TensorFlow模型的高级方法。评估器包括用于常见机器学习任务的预制模型，当然，你也可以使用它们来创建你的自定义模型。  
 
 # tensorflow代码结构 
-[github源代码](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/python) 
+[github源代码](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/python)   
 [源代码分析](https://github.com/sennchi/ai/wiki/tensorflowsrc)  
 
 # tensorflow开发API  
