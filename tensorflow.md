@@ -53,7 +53,8 @@ TF支持部分执行，对于多输出的TF图，可能用户只想获取一个�
 * tensorflow/python/  
   * client 
   * data 
-  * debug
+  * debug  
+tensorflow的调试工具TFBDG。  
   * eager
   * estimator  
 高阶API，可以大幅度的减少我们构建模型的代码量。  
