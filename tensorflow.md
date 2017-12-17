@@ -43,6 +43,10 @@ TF的图中的边分为两种：
 3维及以上叫张量tensors，就是一个体或者多维空间。  
 ### Partial Execution(局部执行)  
 TF支持部分执行，对于多输出的TF图，可能用户只想获取一个输出，此时可以指定需要的输入(feed)和输出(fetch)值。然后TF会自动计算该输出的依赖，然后只计算必要的部分。  
+### 数据集（Datasets）  
+一种创建输入流水线的全新方法（即将数据读取到程序中）  
+### 评估器（Estimator）  
+一种创建TensorFlow模型的高级方法。评估器包括用于常见机器学习任务的预制模型，当然，你也可以使用它们来创建你的自定义模型。  
 
 # tensorflow代码结构 
 [github源代码](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/python) 
@@ -52,6 +56,7 @@ TF支持部分执行，对于多输出的TF图，可能用户只想获取一个�
   * debug
   * eager
   * estimator  
+高阶API，可以大幅度的减少我们构建模型的代码量。  
     * canned  
       * __init__.py
       * baseline.py
@@ -77,7 +82,26 @@ TF支持部分执行，对于多输出的TF图，可能用户只想获取一个�
   * feature_column
   * framework
   * grappler
-  * keras
+  * keras  
+高阶API，可以大幅度的减少我们构建模型的代码量。 Keras API的纯tensorflow实现都封装在这个包中了。 
+    * _impl/keras
+    * activations
+    * applications
+    * backend
+    * callbacks
+    * constraints
+    * datasets
+    * estimator
+    * initializers
+    * layers
+    * losses
+    * metrics
+    * models
+    * optimizers
+    * preprocessing
+    * regularizers
+    * utils
+    * wrappers
   * kernel_tests
   * layers
   * lib
