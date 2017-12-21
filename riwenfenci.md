@@ -29,6 +29,8 @@ JMdict的字典数据也提供了一个检索接口，可以搜索。[jmdict词�
 基于HMM/CRF的分词器。从机器学习的性能角度看，基于CRF的MeCab分词器是最好的。
 mecab-ipadic（ipadic）是日文词典，mecab-ipadic-utf8是日文模型  
 ## JUMAN-7.0     
+Juman/Juman++京都大学の黒橋・河原研究室开发的一个分词器。juman分词器对单词的分类比MeCab更细一些。Juman++是2016年以后新出来的
+分词器，应用了深度学习技术，使用RNN循环神经网络进行模型训练。Juman分词器和文法分析KNP结合使用效果很好。  
 ## ChaSen     
 基于HMM的分词器。  
 
