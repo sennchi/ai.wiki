@@ -1,7 +1,7 @@
 日文分词
 
 
-# 一、词典  
+# 一、词典   
 
 ## ipadic日文词典  
 ipadic是标准的日文词典。所以有很多次新词分不出来。  
@@ -30,6 +30,9 @@ JMdict的字典数据也提供了一个检索接口，可以搜索。[jmdict词�
 ## KANJIDIC/KANJD212日文汉字词典(免费)  
 [下载地址](http://www.edrdg.org/kanjidic/kanjidic.html)   
 
+## 收费类词典  
+* GSK词典  
+[官网]（http://www.gsk.or.jp/catalog/），注册GSK会员可以购买很多日本语言类资源。目前该组织也在逐渐把一些词典资源给开放免费。其中收费的词典如下[收费词典]（http://www.gsk.or.jp/resource/）。  
 
 # 二、分词器  
 ## MeCab (和布蕪)分词器     
@@ -76,13 +79,21 @@ Demo试用：[TinySegmenter分词器试用](http://rakuten-nlp.github.io/rakuten
 # 三、elasticsearch日文分词插件  
 ## ik  
 
+# 四、日文NLP语料
+###   京都大学文本语料  
+由每日新闻社的4万篇新闻稿件经过人工标注校对过后的日语文本语料。可供分词器juman和文法分析knp使用。
+[语料下载]（http://nlp.ist.i.kyoto-u.ac.jp/DLcounter/lime.cgi?down=http://nlp.ist.i.kyoto-u.ac.jp/nl-resource/corpus/KyotoCorpus4.0.tar.gz&name=KyotoCorpus4.0.tar.gz）  
+
+###   京都大学网络文本リード语料
+[语料下载]（http://nlp.ist.i.kyoto-u.ac.jp/nl-resource/KWDLC/download_kwdlc.cgi）。
+
 ## その他　　  
 ### 日文语言NLP关联    
-[日本NLP言語処理学会(The Association for Natural Language Processing)](http://www.anlp.jp)  
-[日本NLP言語情報処理ポータル](http://www.jaist.ac.jp/project/NLP_Portal/)  
+[言語処理学会(The Association for Natural Language Processing)](http://www.anlp.jp)  
+[言語情報処理ポータル](http://www.jaist.ac.jp/project/NLP_Portal/)  
 [黒橋河原研究室](http://nlp.ist.i.kyoto-u.ac.jp)  
-[]()  
-[]()  
+[ACL](https://www.aclweb.org/portal/)  
+[言語資源協会(GSK)](http://www.gsk.or.jp)    
 []()  
 []()  
 []()  
