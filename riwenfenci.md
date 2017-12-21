@@ -1,21 +1,29 @@
-日文分词
+# 关于日文文本搜索   
+日文新闻稿件的检索效果好坏首先看分词。  
+分词好坏取决于分词器。  
+传统基于字符比对的分词器其效果主要取决于词典和算法。  
+日文词典有一些免费的，也有一些如GSK会员制收费的。  
 
 
-# 一、词典   
+# 一、开源词典   
 
-## ipadic日文词典  
+## ipadic日文词典(免费)   
 ipadic是标准的日文词典。所以有很多次新词分不出来。  
-## naist-jdic词典  
-## JUMAN(on JUMAN-7.0)/jumandic (on MeCab)日文词典  
+## naist-jdic词典(免费)   
 
-## UniDic日文词典  
- http://www.tokuteicorpus.jp/dist/  
-  
-## neologd日文词典    
+
+## UniDic日文词典(免费)   
+包含現代語用和古典語用两个词典。 
+词典免费下载：[词典下载](http://unidic.ninjal.ac.jp/download）。  
+Demo：[使用UniDic词典分词效果demo](http://unidic.ninjal.ac.jp/chamame/)  
+
+## neologd日文词典(免费)     
 全称是mecab-ipadic-neologd词典，可以和MeCab分词器搭配使用，可以分出来ipadict标准词典处理不了的单词，包含许多新词。neologd词典可以转化成JUMAN的格式[转换程序github](https://github.com/fumankaitori/neologd2juman)，neologd词典在JUMAN或者JUMAN++分词器中也可以使用。neologd词典可以和ipadic词典搭配一起使用。  
 MeCab分词器+neologd词典进行分词时的试用代码例子如下(python)：  
 ![mecab-neologd](http://wx3.sinaimg.cn/mw690/006f10xcly1fmoifi6p5lj311u0caq50.jpg)  
 MeCab分词器使用neologd词典的开源代码在github上。[MeCab分词器+neologd词典github源码](https://github.com/neologd/mecab-ipadic-neologd)  
+
+## JUMAN(on JUMAN-7.0)/jumandic (on MeCab)日文词典   
 
 ## JMdict日文词典(免费)  
 JMdict或EDICT2是xml格式日语字典文件。JMdict是EDICT2格式的扩展。其版权属于[EDRD](http://www.edrdg.org)（Electronic Dictionary Research and Development Group）。这个字典文件每天都会更新，词典[JMdict词典FTP下载地址](http://ftp.monash.edu/pub/nihongo/00INDEX.html) 。
@@ -30,11 +38,17 @@ JMdict的字典数据也提供了一个检索接口，可以搜索。[jmdict词�
 ## KANJIDIC/KANJD212日文汉字词典(免费)  
 [下载地址](http://www.edrdg.org/kanjidic/kanjidic.html)   
 
-## 收费类词典  
+
+# 二、官方词典   
+有日本官方或民间团体组织正式开发的一些日本语词典或语料。  
+## BCCWJ
+『現代日本語書き言葉均衡コーパス』(BCCWJ)，含１億430万词量。需要花钱购买。  
+
 * GSK词典  
 [官网]（http://www.gsk.or.jp/catalog/），注册GSK会员可以购买很多日本语言类资源。目前该组织也在逐渐把一些词典资源给开放免费。其中收费的词典如下[收费词典]（http://www.gsk.or.jp/resource/）。  
 
-# 二、分词器  
+
+# 三、分词器  
 ## MeCab (和布蕪)分词器     
 基于HMM/CRF的分词器。从机器学习的性能角度看，基于CRF的MeCab分词器是最好的。基于python开发。  
 mecab-ipadic（ipadic）是日文词典，mecab-ipadic-utf8是日文模型。MeCab分词器的用户词典是csv格式。  
@@ -81,7 +95,7 @@ Demo试用：[TinySegmenter分词器试用](http://rakuten-nlp.github.io/rakuten
 
 # 四、日文NLP语料
 ###   京都大学文本语料  
-由每日新闻社的4万篇新闻稿件经过人工标注校对过后的日语文本语料。可供分词器juman和文法分析knp使用。
+由每日新闻社的4万篇新闻稿件经过人工标注校对过后的日语文本语料。可供分词器juman和文法分析knp使用。  
 [语料下载]（http://nlp.ist.i.kyoto-u.ac.jp/DLcounter/lime.cgi?down=http://nlp.ist.i.kyoto-u.ac.jp/nl-resource/corpus/KyotoCorpus4.0.tar.gz&name=KyotoCorpus4.0.tar.gz）  
 
 ###   京都大学网络文本リード语料
@@ -89,12 +103,12 @@ Demo试用：[TinySegmenter分词器试用](http://rakuten-nlp.github.io/rakuten
 
 ## その他　　  
 ### 日文语言NLP关联    
+[国立国語研究所コーパス開発センター](http://pj.ninjal.ac.jp/corpus_center/kotonoha.html)   
 [言語処理学会(The Association for Natural Language Processing)](http://www.anlp.jp)  
 [言語情報処理ポータル](http://www.jaist.ac.jp/project/NLP_Portal/)  
 [黒橋河原研究室](http://nlp.ist.i.kyoto-u.ac.jp)  
 [ACL](https://www.aclweb.org/portal/)  
 [言語資源協会(GSK)](http://www.gsk.or.jp)    
-[]()  
 []()  
 []()  
 
