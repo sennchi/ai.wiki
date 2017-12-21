@@ -7,9 +7,11 @@ mecab-ipadic（ipadic）是日文词典，mecab-ipadic-utf8是日文模型
 
 # 词典  
 ## JMdict词典(免费)  
-JMdict或EDICT2是xml格式日语字典文件。JMdict是EDICT2格式的扩展。其版权属于[EDRD](http://www.edrdg.org)（Electronic Dictionary Research and Development Group）。这个字典文件每天都会更新，词典[FTP下载地址](http://ftp.monash.edu/pub/nihongo/00INDEX.html) 。
+JMdict或EDICT2是xml格式日语字典文件。JMdict是EDICT2格式的扩展。其版权属于[EDRD](http://www.edrdg.org)（Electronic Dictionary Research and Development Group）。这个字典文件每天都会更新，词典[JMdict词典FTP下载地址](http://ftp.monash.edu/pub/nihongo/00INDEX.html) 。
 JMdict字典中日语单词的格式是xml形式，如下图：
-![JMdict字典格式](http://wx1.sinaimg.cn/mw690/006f10xcly1fmodx6oly2j31000hwac8.jpg)
+![JMdict字典格式](http://wx1.sinaimg.cn/mw690/006f10xcly1fmodx6oly2j31000hwac8.jpg)  
+JMdict的字典数据库每天都会更新，每天更新的词可以在这看到：[新词](http://www.edrdg.org/jmdictdb/databaseupdates.html)   
+JMdict的字典数据也提供了一个检索接口，可以搜索。[jmdict词典检索](http://www.edrdg.org/jmdictdb/cgi-bin/srchformq.py?svc=jmdict&sid=)   
 
 ## 日文名称词典(免费)  
 包括日文地名、公司名、人名、产品牌名等各种名称。字典[下载地址](http://www.edrdg.org/enamdict/enamdict_doc.html)。
