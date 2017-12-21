@@ -1,11 +1,7 @@
 日文分词
 
 
-# 分词器  
-## MeCab (和布蕪)     
-mecab-ipadic（ipadic）是日文词典，mecab-ipadic-utf8是日文模型  
-
-# 词典  
+# 一、词典  
 ## 日文词典JMdict(免费)  
 JMdict或EDICT2是xml格式日语字典文件。JMdict是EDICT2格式的扩展。其版权属于[EDRD](http://www.edrdg.org)（Electronic Dictionary Research and Development Group）。这个字典文件每天都会更新，词典[JMdict词典FTP下载地址](http://ftp.monash.edu/pub/nihongo/00INDEX.html) 。
 JMdict字典中日语单词的格式是xml形式，如下图：
@@ -19,5 +15,10 @@ JMdict的字典数据也提供了一个检索接口，可以搜索。[jmdict词�
 ## 日文汉字词典KANJIDIC/KANJD212(免费)  
 [下载地址](http://www.edrdg.org/kanjidic/kanjidic.html)   
 
-# elasticsearch日文分词插件  
+
+# 二、分词器  
+## MeCab (和布蕪)     
+mecab-ipadic（ipadic）是日文词典，mecab-ipadic-utf8是日文模型  
+
+# 三、elasticsearch日文分词插件  
 ## ik  
