@@ -57,6 +57,7 @@ JMdict的字典数据也提供了一个检索接口，可以搜索。[jmdict词�
 [下载地址](https://github.com/mt819/Canna-Dictionary)    
 
 ## 10. 日本地名词典  
+日本地名大全：[下载](https://geonlp.ex.nii.ac.jp)  
 日本の郡・市区町村:[下载](https://geonlp.ex.nii.ac.jp/dictionary/geonlp/japan_city)    
 
 
@@ -141,7 +142,7 @@ elasticsearch可以带分词器插件ik，ansj等。
 [黒橋河原研究室](http://nlp.ist.i.kyoto-u.ac.jp)  
 [ACL](https://www.aclweb.org/portal/)  
 [言語資源協会(GSK)](http://www.gsk.or.jp)    
-[]()    
+[GeoNLP](https://geonlp.ex.nii.ac.jp)      
 []()    
 
 ### 用语中日对照     
