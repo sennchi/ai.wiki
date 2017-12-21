@@ -32,18 +32,36 @@ JMdict的字典数据也提供了一个检索接口，可以搜索。[jmdict词�
 
 
 # 二、分词器  
-## MeCab (和布蕪)     
+## MeCab (和布蕪)分词器     
 基于HMM/CRF的分词器。从机器学习的性能角度看，基于CRF的MeCab分词器是最好的。
-mecab-ipadic（ipadic）是日文词典，mecab-ipadic-utf8是日文模型。MeCab分词器的用户词典是csv格式。    
-## JUMAN-7.0     
+mecab-ipadic（ipadic）是日文词典，mecab-ipadic-utf8是日文模型。MeCab分词器的用户词典是csv格式。  
+MeCab分词器中使用如下方式设置要选择的词典：  
+`辞書タイプを選びます。"neologd", "all", "ipadic", "user", ""が選べます。`  
+`mecab_wrapper = JapaneseTokenizer.MecabWrapper(dictType='neologd')`  
+
+    
+
+## Juman分词器     
 Juman/Juman++京都大学の黒橋・河原研究室开发的一个分词器。juman分词器对单词的分类比MeCab更细一些。Juman++是2016年以后新出来的
 分词器，应用了深度学习技术，使用RNN循环神经网络进行模型训练。Juman分词器和文法分析KNP结合使用效果很好。Juman++分词器和KNP的组合
 使用效果更好。    
 [Juman的分词体系](http://www.unixuser.org/%7Eeuske/doc/postag/)。  
-## ChaSen     
+
+## Juman++分词器     
+
+## ChaSen分词器     
 基于HMM的分词器。  
 [ChaSen的分词体系](http://www.unixuser.org/%7Eeuske/doc/postag/)。  
-## Kytea  
+
+## Kytea分词器  
+
+## TinySegmenter  
+javascript写的分词器，可用于web程序的开发，在浏览器中既可以分词。js分词器中表现最好的。  
+原理介绍：[论文](http://anthology.aclweb.org/C/C14/C14-2009.pdf)  
+源代码：[TinySegmenter分词器github开源代码](https://github.com/rakuten-nlp/rakutenma)  
+Demo试用：[TinySegmenter分词器试用](http://rakuten-nlp.github.io/rakutenma/)    
+
+## kuromoji.js  
 
 # 三、elasticsearch日文分词插件  
 ## ik  
