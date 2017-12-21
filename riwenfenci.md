@@ -13,8 +13,10 @@ JMdict字典中日语单词的格式是xml形式，如下图：
 JMdict的字典数据库每天都会更新，每天更新的词可以在这看到：[新词](http://www.edrdg.org/jmdictdb/databaseupdates.html)   
 JMdict的字典数据也提供了一个检索接口，可以搜索。[jmdict词典检索](http://www.edrdg.org/jmdictdb/cgi-bin/srchformq.py?svc=jmdict&sid=)   
 
-## 日文名称词典(免费)  
+## 日文名称词典ENAMDICT(免费)  
 包括日文地名、公司名、人名、产品牌名等各种名称。字典[下载地址](http://www.edrdg.org/enamdict/enamdict_doc.html)。
+
+## 日文汉字词典KANJIDIC/KANJD212(免费)  
 
 
 # elasticsearch日文分词插件  
