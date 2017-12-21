@@ -2,6 +2,11 @@
 
 
 # 一、词典  
+## JUMAN词典(on JUMAN-7.0)/jumandic (on MeCab)  
+## UniDic词典  
+ http://www.tokuteicorpus.jp/dist/  
+## NAIST-jdic/IPADIC词典  
+
 ## 日文词典JMdict(免费)  
 JMdict或EDICT2是xml格式日语字典文件。JMdict是EDICT2格式的扩展。其版权属于[EDRD](http://www.edrdg.org)（Electronic Dictionary Research and Development Group）。这个字典文件每天都会更新，词典[JMdict词典FTP下载地址](http://ftp.monash.edu/pub/nihongo/00INDEX.html) 。
 JMdict字典中日语单词的格式是xml形式，如下图：
@@ -18,7 +23,11 @@ JMdict的字典数据也提供了一个检索接口，可以搜索。[jmdict词�
 
 # 二、分词器  
 ## MeCab (和布蕪)     
+基于HMM/CRF的分词器。从机器学习的性能角度看，基于CRF的MeCab分词器是最好的。
 mecab-ipadic（ipadic）是日文词典，mecab-ipadic-utf8是日文模型  
+## JUMAN-7.0     
+## ChaSen     
+基于HMM的分词器。  
 
 # 三、elasticsearch日文分词插件  
 ## ik  
