@@ -2,13 +2,19 @@
 
 
 # 一、词典  
+
+## ipadic日文词典  
+ipadic是标准的日文词典。所以有很多次新词分不出来。  
+## naist-jdic词典  
 ## JUMAN(on JUMAN-7.0)/jumandic (on MeCab)日文词典  
+
 ## UniDic日文词典  
  http://www.tokuteicorpus.jp/dist/  
-## NAIST-jdic/IPADIC日文词典  
-ipadic是标准的日文词典。所以有很多次新词分不出来。    
+  
 ## neologd日文词典    
-全称是mecab-ipadic-neologd，可以分出来ipadict标准词典处理不了的单词。  
+全称是mecab-ipadic-neologd词典，可以和MeCab分词器搭配使用，可以分出来ipadict标准词典处理不了的单词，包含许多新词。neologd词典可以转化成JUMAN的格式[转换程序github](https://github.com/fumankaitori/neologd2juman)，neologd词典在JUMAN或者JUMAN++分词器中也可以使用。neologd词典可以和ipadic词典搭配一起使用。  
+MeCab分词器+neologd词典进行分词时的试用代码例子如下(python)：  
+![mecab-neologd](http://wx3.sinaimg.cn/mw690/006f10xcly1fmoifi6p5lj311u0caq50.jpg)
 
 ## JMdict日文词典(免费)  
 JMdict或EDICT2是xml格式日语字典文件。JMdict是EDICT2格式的扩展。其版权属于[EDRD](http://www.edrdg.org)（Electronic Dictionary Research and Development Group）。这个字典文件每天都会更新，词典[JMdict词典FTP下载地址](http://ftp.monash.edu/pub/nihongo/00INDEX.html) 。
@@ -30,7 +36,8 @@ JMdict的字典数据也提供了一个检索接口，可以搜索。[jmdict词�
 mecab-ipadic（ipadic）是日文词典，mecab-ipadic-utf8是日文模型  
 ## JUMAN-7.0     
 Juman/Juman++京都大学の黒橋・河原研究室开发的一个分词器。juman分词器对单词的分类比MeCab更细一些。Juman++是2016年以后新出来的
-分词器，应用了深度学习技术，使用RNN循环神经网络进行模型训练。Juman分词器和文法分析KNP结合使用效果很好。  
+分词器，应用了深度学习技术，使用RNN循环神经网络进行模型训练。Juman分词器和文法分析KNP结合使用效果很好。Juman++分词器和KNP的组合
+使用效果更好。    
 ## ChaSen     
 基于HMM的分词器。  
 
