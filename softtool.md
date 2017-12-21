@@ -2,6 +2,7 @@
 
 
 ### 视频编辑软件  
+
 mac版视频编辑软件  
 * MovieMator  
 免费视频编辑软件  
@@ -9,6 +10,11 @@ mac版视频编辑软件
 * Final Cut Pro X  
 [百度网盘下载](https://pan.baidu.com/s/1dEB9T9f)  
 * Adobe Premier    
+
+mp4转avi工具  
+
+* Video Converter for Mac MP4  
+[下载](http://www.daniusoft.com/cn/convert-avi/mp4-to-avi-mac.html)  
 
 ### 开发类软件  
 * Intellij IDEA  
