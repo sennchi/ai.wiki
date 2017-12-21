@@ -1,4 +1,4 @@
-# 关于稿件检索优化   
+# 关于日文稿件检索优化   
 > 检索技术水平分三个等级：字符比对检索、个性化检索、语义检索。目前业务系统中所涉及的检索基本都指的是字符比对检索。  
 > 以下探讨主要针对字符比对检索。  
 
@@ -53,21 +53,26 @@ JMdict的字典数据也提供了一个检索接口，可以搜索。[jmdict词�
 ## 8.  KANJIDIC/KANJD212日文汉字词典(免费)  
 [下载地址](http://www.edrdg.org/kanjidic/kanjidic.html)   
 
+## 9.  Canna dic  
+[下载地址](https://github.com/mt819/Canna-Dictionary)    
+
+## 10. 日本地名词典  
+日本の郡・市区町村:[下载](https://geonlp.ex.nii.ac.jp/dictionary/geonlp/japan_city)    
+
 
 # 二、商用词典(收费)   
 有日本官方、民间团体组织、日本公司正式开发的一些日本语词典或语料。    
 
-## 9.  EDR単語辞書(V2.0)  
+## 10.  EDR単語辞書(V2.0)  
 EDR未知語集词典是日本JSP公司的产品。可以联系这个[公司](http://www.jsa.co.jp/lg/edr_unk_entry/)购买，该公司还提供分词软件、NLP日文文本分析软件等。该[公司](http://www.jsa.co.jp/lg/ko-bakoj/)开发的Ko-BaKo/J软件自带150万词典。  
 
-## 10.  GSK词典  
+## 11.  GSK词典  
 [官网]（http://www.gsk.or.jp/catalog/），注册GSK会员可以购买很多日本语言类资源。目前该组织也在逐渐把一些词典资源给开放免费。其中收费的词典如下[收费词典]（http://www.gsk.or.jp/resource/）。  
 
 
 # 三、分词器  
 ## 1.  MeCab (和布蕪)分词器     
-基于HMM/CRF的分词器。从机器学习的性能角度看，基于CRF的MeCab分词器是最好的。基于python开发。  
-mecab-ipadic（ipadic）是日文词典，mecab-ipadic-utf8是日文模型。MeCab分词器的用户词典是csv格式。  
+基于CRF学习模型的分词器。从机器学习的性能角度看，基于CRF的MeCab分词器是最好的。基于C++开发，也有python和java接口。 Mecab比较新，优于Juman、Chasen。mecab-ipadic（ipadic）是日文词典，mecab-ipadic-utf8是日文模型。MeCab分词器的用户词典是csv格式。  
 MeCab分词器中使用如下方式设置要选择的词典：  
 `辞書タイプを選びます。"neologd", "all", "ipadic", "user", ""が選べます。`  
 `mecab_wrapper = JapaneseTokenizer.MecabWrapper(dictType='neologd')`  
@@ -75,7 +80,7 @@ MeCab分词器中使用如下方式设置要选择的词典：
     
 
 ## 2.  Juman分词器     
-Juman/Juman++京都大学の黒橋・河原研究室开发的一个分词器。juman分词器对单词的分类比MeCab更细一些。Juman分词器和文法分析KNP结合使用效果很好。Juman++分词器和KNP的组合
+Juman/Juman++京都大学の黒橋・河原研究室开发的一个分词器。juman分词器对单词的分类比MeCab更细一些。Juman分词器和文法分析KNP结合使用效果很好。Juman++分词器和KNP的组合。
 使用效果更好。    
 [Juman的分词体系](http://www.unixuser.org/%7Eeuske/doc/postag/)。  
 Demo试用：[Juman分词器试用1](http://reed.kuee.kyoto-u.ac.jp/nl-resource/juman-form.html)  
@@ -86,7 +91,7 @@ Juman++是2016年以后新出来的分词器，应用了深度学习技术，使
 Demo试用：[Juman++分词器试用](http://nlp.ist.i.kyoto-u.ac.jp/EN/index.php?JUMAN++)    
 
 ## 4.  ChaSen分词器     
-基于HMM的分词器。  
+基于HMM学习模型的分词器。chasen分词器比较老旧了。    
 [ChaSen的分词体系](http://www.unixuser.org/%7Eeuske/doc/postag/)。  
 
 ## 5.  Kytea分词器  
