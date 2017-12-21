@@ -17,7 +17,7 @@ JMdict的字典数据也提供了一个检索接口，可以搜索。[jmdict词�
 包括日文地名、公司名、人名、产品牌名等各种名称。字典[下载地址](http://www.edrdg.org/enamdict/enamdict_doc.html)。
 
 ## 日文汉字词典KANJIDIC/KANJD212(免费)  
-
+[下载地址](http://www.edrdg.org/kanjidic/kanjidic.html)   
 
 # elasticsearch日文分词插件  
 ## ik  
