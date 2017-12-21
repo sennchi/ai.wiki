@@ -1,7 +1,8 @@
 # 关于稿件检索优化   
 > 检索技术水平分三个等级：字符比对检索、个性化检索、语义检索。目前业务系统中所涉及的检索基本都指的是字符比对检索。  
-> 字符比对检索是需要考虑词典、分词器等。一下探讨主要针对字符比对检索。  
+> 以下探讨主要针对字符比对检索。  
 
+字符比对检索结果不好，不仅仅是词典的问题，分词器也很重要。  
 日文新闻稿件的检索效果好坏首先看词典、其次看分词器、然后看检索引擎、最后看展现结果。   
 编辑对稿件检索不满意，可以从以上四个层面找到原因，相应的可以从以上四个层面优化检索。    
 * A层：词典。  
@@ -19,23 +20,25 @@
 # 一、开源词典(免费)   
 
 ## 1.  ipadic日文词典(免费)   
-ipadic是标准的日文词典。所以有很多次新词分不出来。  
+ipadic是标准的日文词典。2015年3月之后就少有更新维护了，所以有很多次新词分不出来。而MeCab的新用语词典(mecab-ipadic-neologd)侧更新的比较及时弥补了这个不足。  
 
 ## 2.  naist-jdic词典(免费)   
+利用NAIST-jdic作为种子词典，RWCテキストコーパス作为语料，用MeCab/ChaSen分词器可以训练学习新词。  
 
-
-## 3.  UniDic日文词典(免费)   
-包含現代語用和古典語用两个词典。 
-词典免费下载：[词典下载](http://unidic.ninjal.ac.jp/download）。  
-Demo：[使用UniDic词典分词效果demo](http://unidic.ninjal.ac.jp/chamame/)  
-
-## 4.  neologd日文词典(免费)     
+## 3.  neologd日文词典(免费)     
 全称是mecab-ipadic-neologd词典，可以和MeCab分词器搭配使用，可以分出来ipadict标准词典处理不了的单词，包含许多新词。neologd词典可以转化成JUMAN的格式[转换程序github](https://github.com/fumankaitori/neologd2juman)，neologd词典在JUMAN或者JUMAN++分词器中也可以使用。neologd词典可以和ipadic词典搭配一起使用。  
 MeCab分词器+neologd词典进行分词时的试用代码例子如下(python)：  
 ![mecab-neologd](http://wx3.sinaimg.cn/mw690/006f10xcly1fmoifi6p5lj311u0caq50.jpg)  
-MeCab分词器使用neologd词典的开源代码在github上。[MeCab分词器+neologd词典github源码](https://github.com/neologd/mecab-ipadic-neologd)  
+MeCab分词器使用neologd词典([mecab-ipadic-neologd](http://diary.overlasting.net/2015-03-13-1.html))的开源代码在github上。[MeCab分词器+neologd词典github源码](https://github.com/neologd/mecab-ipadic-neologd)    
 
-## 5.  JUMAN(on JUMAN-7.0)/jumandic (on MeCab)日文词典   
+
+## 4.  UniDic日文词典(免费)   
+包含現代語用和古典語用两个词典。利用UniDic作为种子词典，日本語コーパスコアデータ作为语料，用MeCab/ChaSen分词器可以训练学习新词。 
+词典免费下载：[词典下载](http://unidic.ninjal.ac.jp/download）。  
+Demo：[使用UniDic词典分词效果demo](http://unidic.ninjal.ac.jp/chamame/)    
+
+## 5.  juman(on JUMAN-7.0)/jumandic (on MeCab)日文词典   
+利用jumandic作为种子词典，利用京都大学テキストコーパス作为语料，可以训练学习新的词出来。
 
 ## 6.  JMdict日文词典(免费)  
 JMdict或EDICT2是xml格式日语字典文件。JMdict是EDICT2格式的扩展。其版权属于[EDRD](http://www.edrdg.org)（Electronic Dictionary Research and Development Group）。这个字典文件每天都会更新，词典[JMdict词典FTP下载地址](http://ftp.monash.edu/pub/nihongo/00INDEX.html) 。
@@ -57,10 +60,7 @@ JMdict的字典数据也提供了一个检索接口，可以搜索。[jmdict词�
 ## 9.  EDR単語辞書(V2.0)  
 EDR未知語集词典是日本JSP公司的产品。可以联系这个[公司](http://www.jsa.co.jp/lg/edr_unk_entry/)购买，该公司还提供分词软件、NLP日文文本分析软件等。该[公司](http://www.jsa.co.jp/lg/ko-bakoj/)开发的Ko-BaKo/J软件自带150万词典。  
 
-## 10.  BCCWJ
-『現代日本語書き言葉均衡コーパス』(BCCWJ)，含１億430万词量。需要花钱购买。  
-
-## 11.  GSK词典  
+## 10.  GSK词典  
 [官网]（http://www.gsk.or.jp/catalog/），注册GSK会员可以购买很多日本语言类资源。目前该组织也在逐渐把一些词典资源给开放免费。其中收费的词典如下[收费词典]（http://www.gsk.or.jp/resource/）。  
 
 
@@ -78,7 +78,8 @@ MeCab分词器中使用如下方式设置要选择的词典：
 Juman/Juman++京都大学の黒橋・河原研究室开发的一个分词器。juman分词器对单词的分类比MeCab更细一些。Juman分词器和文法分析KNP结合使用效果很好。Juman++分词器和KNP的组合
 使用效果更好。    
 [Juman的分词体系](http://www.unixuser.org/%7Eeuske/doc/postag/)。  
-Demo试用：[Juman分词器试用](http://reed.kuee.kyoto-u.ac.jp/nl-resource/juman-form.html)  
+Demo试用：[Juman分词器试用1](http://reed.kuee.kyoto-u.ac.jp/nl-resource/juman-form.html)  
+Demo试用：[Juman分词器试用2](http://reed.kuee.kyoto-u.ac.jp/nl-resource/cgi-bin/juman.cgi）
 
 ## 3.  Juman++分词器     
 Juman++是2016年以后新出来的分词器，应用了深度学习技术，使用[RNN](https://github.com/sennchi/ai/wiki/rnn)循环神经网络进行模型训练。  
@@ -110,13 +111,22 @@ Demo试用：[TinySegmenter分词器试用](http://rakuten-nlp.github.io/rakuten
 ## elasticsearch（Lucene）  
 elasticsearch可以带分词器插件ik，ansj等。    
 
-# 五、日文NLP语料
+# 五、语料
 ###   京都大学文本语料  
 由每日新闻社的4万篇新闻稿件经过人工标注校对过后的日语文本语料。可供分词器juman和文法分析knp使用。  
 [语料下载]（http://nlp.ist.i.kyoto-u.ac.jp/DLcounter/lime.cgi?down=http://nlp.ist.i.kyoto-u.ac.jp/nl-resource/corpus/KyotoCorpus4.0.tar.gz&name=KyotoCorpus4.0.tar.gz）  
 
 ###   京都大学网络文本リード语料  
 [语料下载]（http://nlp.ist.i.kyoto-u.ac.jp/nl-resource/KWDLC/download_kwdlc.cgi）。  
+
+### 日本語コーパスコアデータ语料   
+現時点では「正式公開版 DVD」に収録されているもの。  
+
+### RWCテキストコーパス语料  
+跟NICT或者GSK (言語資源協会)可以买这个语料。  
+
+## 10.  BCCWJ
+『現代日本語書き言葉均衡コーパス』(BCCWJ)，含１億430万词量。需要花钱购买。   
 
 # 六、その他　　  
 ### 日文语言NLP关联    
