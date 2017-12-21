@@ -45,9 +45,10 @@ MeCab分词器中使用如下方式设置要选择的词典：
 Juman/Juman++京都大学の黒橋・河原研究室开发的一个分词器。juman分词器对单词的分类比MeCab更细一些。Juman分词器和文法分析KNP结合使用效果很好。Juman++分词器和KNP的组合
 使用效果更好。    
 [Juman的分词体系](http://www.unixuser.org/%7Eeuske/doc/postag/)。  
+Demo试用：[Juman分词器试用](http://reed.kuee.kyoto-u.ac.jp/nl-resource/juman-form.html)  
 
 ## Juman++分词器     
-Juman++是2016年以后新出来的分词器，应用了深度学习技术，使用RNN循环神经网络进行模型训练。
+Juman++是2016年以后新出来的分词器，应用了深度学习技术，使用[RNN](https://github.com/sennchi/ai/wiki/rnn)循环神经网络进行模型训练。
 Demo试用：[Juman++分词器试用](http://nlp.ist.i.kyoto-u.ac.jp/EN/index.php?JUMAN++)   
 
 ## ChaSen分词器     
@@ -76,6 +77,16 @@ Demo试用：[TinySegmenter分词器试用](http://rakuten-nlp.github.io/rakuten
 ## ik  
 
 ## その他　　  
+### 日文语言NLP关联    
+[日本NLP言語処理学会(The Association for Natural Language Processing)](http://www.anlp.jp)  
+[日本NLP言語情報処理ポータル](http://www.jaist.ac.jp/project/NLP_Portal/)  
+[黒橋河原研究室](http://nlp.ist.i.kyoto-u.ac.jp)  
+[]()  
+[]()  
+[]()  
+[]()  
+[]()  
+
 ### 用语中日对照    
 形態素解析器：分词器  
 品詞：单词  
