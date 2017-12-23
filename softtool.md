@@ -25,6 +25,10 @@ mp4转avi工具
 注：将这条数据加入之后会提示保存，然后确认之后，重新打开hosts文件确认是否添加成功，有时候会提示确认两次。
 3、从http://idea.lanyus.com页面上点击“获得注册码”后粘贴到intellij idea中去。
 
+### 软件下载   
+* [Vector](http://www.vector.co.jp)  
+一个日文软件下载网站   
+
 ### 翻墙软件 
 * AsTrill  
 * HideMe APN    
