@@ -80,6 +80,7 @@ EDR未知語集词典是日本JSP公司的产品。可以联系这个[公司](ht
 MeCab分词器中使用如下方式设置要选择的词典：  
 `辞書タイプを選びます。"neologd", "all", "ipadic", "user", ""が選べます。`  
 `mecab_wrapper = JapaneseTokenizer.MecabWrapper(dictType='neologd')`  
+MeCab分词器可以加载的词典有neoglod词典，或者ipadic词典。  
 
 ## 2.  neologd分词器  
 [github源码](https://github.com/neologd/mecab-ipadic-neologd)      
