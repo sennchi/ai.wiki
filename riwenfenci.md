@@ -72,44 +72,47 @@ EDR未知語集词典是日本JSP公司的产品。可以联系这个[公司](ht
 
 
 # 三、分词器  
-## 1.  MeCab (和布蕪)分词器     
+## 1.  MeCab分词器     
 基于CRF学习模型的分词器。从机器学习的性能角度看，基于CRF的MeCab分词器是最好的。基于C++开发，也有python和java接口。 Mecab比较新，优于Juman、Chasen。mecab-ipadic（ipadic）是日文词典，mecab-ipadic-utf8是日文模型。MeCab分词器的用户词典是csv格式。  
 MeCab分词器中使用如下方式设置要选择的词典：  
 `辞書タイプを選びます。"neologd", "all", "ipadic", "user", ""が選べます。`  
 `mecab_wrapper = JapaneseTokenizer.MecabWrapper(dictType='neologd')`  
 
-    
+## 2.  neologd分词器  
+[github源码](https://github.com/neologd/mecab-ipadic-neologd)      
 
-## 2.  Juman分词器     
+## 3.  Juman分词器     
 Juman/Juman++京都大学の黒橋・河原研究室开发的一个分词器。juman分词器对单词的分类比MeCab更细一些。Juman分词器和文法分析KNP结合使用效果很好。Juman++分词器和KNP的组合。
 使用效果更好。    
 [Juman的分词体系](http://www.unixuser.org/%7Eeuske/doc/postag/)。  
 Demo试用：[Juman分词器试用1](http://reed.kuee.kyoto-u.ac.jp/nl-resource/juman-form.html)  
 Demo试用：[Juman分词器试用2](http://reed.kuee.kyoto-u.ac.jp/nl-resource/cgi-bin/juman.cgi）
 
-## 3.  Juman++分词器     
+## 4.  Juman++分词器     
 Juman++是2016年以后新出来的分词器，应用了深度学习技术，使用[RNN](https://github.com/sennchi/ai/wiki/rnn)循环神经网络进行模型训练。  
 Demo试用：[Juman++分词器试用](http://nlp.ist.i.kyoto-u.ac.jp/EN/index.php?JUMAN++)    
 
-## 4.  ChaSen分词器     
+## 5.  ChaSen分词器     
 基于HMM学习模型的分词器。chasen分词器比较老旧了。    
 [ChaSen的分词体系](http://www.unixuser.org/%7Eeuske/doc/postag/)。  
 
-## 5.  Kytea分词器  
+## 6.  Kytea分词器  
 Kytea的分词算法和Mecab、Juman都不同。使用了SVM和逻辑回归算法。分类器采用的是LIBLINEAR。附带了UniDic字典数据，  
 Kytea分词器源码：[github源码](https://github.com/neubig/kytea)  
 
-## 6.  TinySegmenter  
+## 7.  TinySegmenter  
 用javascript写的分词器，可用于web程序的nlp应用开发，在浏览器中既可以分词。js分词器中表现最好的。  
 原理介绍：[论文](http://anthology.aclweb.org/C/C14/C14-2009.pdf)  
 源代码：[TinySegmenter分词器github开源代码](https://github.com/rakuten-nlp/rakutenma)  
 Demo试用：[TinySegmenter分词器试用](http://rakuten-nlp.github.io/rakutenma/)    
 
-## 7.  kuromoji.js  
+## 8.  kuromoji.js  
 用javascript写的分词器。
 
+## 9.  yahoo日文分词器  
+以api形式提供分词服务。Restful接口，24小时内请求不能超过5万次。[Yahoo日本語形態素解析](https://developer.yahoo.co.jp/webapi/jlp/ma/v1/parse.html)  
 
-## 8.  其他开源分词  
+## 10.  其他开源分词  
 * JapaneseTokenizers:[github源码 ](https://github.com/Kensuke-Mitsuzawa/JapaneseTokenizers)  
 用python写的一个分词包装程序，里面包装了多个分词器，包括Mecab、Juman、Juman++、Kytea  
 
@@ -146,5 +149,5 @@ elasticsearch可以带分词器插件ik，ansj等。
 []()    
 
 ### 用语中日对照     
-形態素解析器：分词器   
-品詞：单词词类    
+* 形態素解析器：分词器   
+* 品詞：单词词类，日文分为“体言（たいげん）”（没有活用的词）和“用言（ようげん）”（有活用的词）。体言包括名词，代词，数词，副词，连词（接続词せつぞくし），连体词（れんたいし），感叹词（感动词かんどうし）；用言包括动词，形容词，形容动词     
