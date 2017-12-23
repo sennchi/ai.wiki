@@ -29,6 +29,9 @@ mp4转avi工具
 * [Vector](http://www.vector.co.jp)  
 一个日文软件下载网站   
 
+* [osdn](https://zh.osdn.net)  
+开发和下载开源软件  
+
 ### 翻墙软件 
 * AsTrill  
 * HideMe APN    
