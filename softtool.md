@@ -32,6 +32,12 @@ mp4转avi工具
 * [osdn](https://zh.osdn.net)  
 开发和下载开源软件  
 
+* [sourceforge](https://sourceforge.net)  
+开源软件基地  
+
+* [github](https://github.com)  
+全球最大的开源软件基地  
+
 ### 翻墙软件 
 * AsTrill  
 * HideMe APN    
