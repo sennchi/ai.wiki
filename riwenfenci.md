@@ -1,4 +1,7 @@
-# 关于日文稿件检索优化   
+# 日文分词
+日文分词是日文文本检索的基础。本章分析日文分词技术应用。  
+
+# 前言：关于日文稿件检索优化   
 > 检索技术水平分三个等级：字符比对检索、个性化检索、语义检索。目前业务系统中所涉及的检索基本都指的是字符比对检索。  
 > 以下探讨主要针对字符比对检索。  
 
@@ -115,7 +118,10 @@ Demo试用：[TinySegmenter分词器试用](http://rakuten-nlp.github.io/rakuten
 ## 10.  Tofu日文分词器    
 一个比MeCab轻量级的日文分词器，词典量大约是MeCab的十分之一。.net技术开发的，所以只能用在windows环境下。  
 
-## 11.  其他开源分词  
+## 11.  lgo日文分词器    
+java编写的日文分词器，字典可以和mecab的字典互换。[源代码](https://zh.osdn.net/projects/igo/releases/)
+ 
+## 12.  其他开源分词  
 * JapaneseTokenizers:[github源码 ](https://github.com/Kensuke-Mitsuzawa/JapaneseTokenizers)  
 用python写的一个分词包装程序，里面包装了多个分词器，包括Mecab、Juman、Juman++、Kytea  
 
