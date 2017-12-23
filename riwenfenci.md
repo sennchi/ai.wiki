@@ -23,7 +23,7 @@
 # 一、开源词典(免费)   
 
 ## 1.  ipadic日文词典(免费)   
-ipadic是标准的日文词典。2015年3月之后就少有更新维护了，所以有很多次新词分不出来。而MeCab的新用语词典(mecab-ipadic-neologd)侧更新的比较及时弥补了这个不足。  
+ipadic是mecab用的日文词典。2015年3月之后就少有更新维护了，所以有很多次新词分不出来。而MeCab的新用语词典(mecab-ipadic-neologd)侧更新的比较及时弥补了这个不足。  
 
 ## 2.  naist-jdic词典(免费)   
 利用NAIST-jdic作为种子词典，RWCテキストコーパス作为语料，用MeCab/ChaSen分词器可以训练学习新词。  
@@ -109,8 +109,8 @@ Kytea分词器源码：[github源码](https://github.com/neubig/kytea)
 源代码：[TinySegmenter分词器github开源代码](https://github.com/rakuten-nlp/rakutenma)  
 Demo试用：[TinySegmenter分词器试用](http://rakuten-nlp.github.io/rakutenma/)    
 
-## 8.  kuromoji.js  
-用javascript写的分词器。
+## 8.  kuromoji分词器  
+用java写的分词器。内嵌的是MeCab-ipadic词典。也支持用户自定义词典。
 
 ## 9.  yahoo日文分词器  
 以api形式提供分词服务。Restful接口，24小时内请求不能超过5万次。[Yahoo日本語形態素解析](https://developer.yahoo.co.jp/webapi/jlp/ma/v1/parse.html)  
