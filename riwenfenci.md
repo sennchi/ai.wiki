@@ -112,7 +112,10 @@ Demo试用：[TinySegmenter分词器试用](http://rakuten-nlp.github.io/rakuten
 ## 9.  yahoo日文分词器  
 以api形式提供分词服务。Restful接口，24小时内请求不能超过5万次。[Yahoo日本語形態素解析](https://developer.yahoo.co.jp/webapi/jlp/ma/v1/parse.html)  
 
-## 10.  其他开源分词  
+## 10.  Tofu日文分词器    
+一个比MeCab轻量级的日文分词器，词典量大约是MeCab的十分之一。.net技术开发的，所以只能用在windows环境下。  
+
+## 11.  其他开源分词  
 * JapaneseTokenizers:[github源码 ](https://github.com/Kensuke-Mitsuzawa/JapaneseTokenizers)  
 用python写的一个分词包装程序，里面包装了多个分词器，包括Mecab、Juman、Juman++、Kytea  
 
