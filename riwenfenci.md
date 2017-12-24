@@ -124,7 +124,7 @@ java编写的日文分词器，字典可以和mecab的字典互换。[源代码]
 
 ## 12. Sudachi日文分词器  
 新推出的日文分词器，比mecab表现还要优[github源码](https://github.com/WorksApplications/Sudachi)。    
-
+Sudachi配合Elasticsearch一起使用，[使用配置手顺](https://qiita.com/matsuda_vla/items/9922e34e7623900eadc1)   
 ## 13.  其他开源分词  
 * JapaneseTokenizers:[github源码 ](https://github.com/Kensuke-Mitsuzawa/JapaneseTokenizers)  
 用python写的一个分词包装程序，里面包装了多个分词器，包括Mecab、Juman、Juman++、Kytea  
