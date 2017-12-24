@@ -1,14 +1,19 @@
 # NLP公司  
 
+
+### Google NLP
+* [google nlp](https://cloud.google.com/natural-language/)
+支持实体识别、情感分析、文本分类等功能，支持英语、日文、中文等10种语言的nlp分析。  
+
+### 微软NLP
+* [microsoft nlp](https://github.com/sennchi/ai/wiki/microsoft)
+
 ### IBM Watson  
 * [API Reference](https://www.ibm.com/watson/developercloud/natural-language-understanding/api/v1/?cm_mc_sid_50200000=1511898418&cm_mc_sid_52640000=1511898418&cm_mc_uid=16310025689415118984187)  
 * [watson-developer-cloud/java-sdk(from github)](https://github.com/watson-developer-cloud/java-sdk)  
 
 ### 亚马逊NLP
 * [Amazon Comprehend](https://github.com/sennchi/ai/wiki/amazonai)
-
-### 微软NLP
-* [microsoft nlp](https://github.com/sennchi/ai/wiki/microsoft)
 
 ### Salesforce NLP
 * [Einstein Language API]()
