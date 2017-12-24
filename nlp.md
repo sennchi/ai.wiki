@@ -32,7 +32,7 @@
 python代码[github下载](https://github.com/DataTeaser/textteaser), TextTeaser是用于自动摘要的一个python框架库。其商业支持由DataTeaser提供。
 * MALLET  
 java写的开源nlp框架。  
-* word2vec  
+* [word2vec](https://github.com/sennchi/ai/wiki/word2vec)     
 * doc2vec  
 
 
