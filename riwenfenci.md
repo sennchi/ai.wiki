@@ -120,9 +120,12 @@ Demo试用：[TinySegmenter分词器试用](http://rakuten-nlp.github.io/rakuten
 一个比MeCab轻量级的日文分词器，词典量大约是MeCab的十分之一。.net技术开发的，所以只能用在windows环境下。  
 
 ## 11.  lgo日文分词器    
-java编写的日文分词器，字典可以和mecab的字典互换。[源代码](https://zh.osdn.net/projects/igo/releases/)
- 
-## 12.  其他开源分词  
+java编写的日文分词器，字典可以和mecab的字典互换。[源代码](https://zh.osdn.net/projects/igo/releases/) 
+
+## 12. Sudachi日文分词器  
+新推出的日文分词器，比mecab表现还要优[github源码](https://github.com/WorksApplications/Sudachi)。    
+
+## 13.  其他开源分词  
 * JapaneseTokenizers:[github源码 ](https://github.com/Kensuke-Mitsuzawa/JapaneseTokenizers)  
 用python写的一个分词包装程序，里面包装了多个分词器，包括Mecab、Juman、Juman++、Kytea  
 
