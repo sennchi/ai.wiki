@@ -1,6 +1,4 @@
-tensorflow   
-https://qiita.com/tawago/items/c977c79b76c5979874e8  
-https://robobu.io/2017/12/12/tensorflow101/   
+tensorflow    
 
 tensorflow Github官网: [https://github.com/tensorflow](https://github.com/tensorflow)    
 tensorflow 正式官网-需翻墙: [https://www.tensorflow.org](https://www.tensorflow.org)  
