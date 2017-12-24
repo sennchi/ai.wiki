@@ -51,7 +51,8 @@ TF的图中的边分为两种：
 一个二阶张量就是平常所说的矩阵，一阶张量可以认为是一个向量，对于一个二阶张量可以用语句t[i, j]来访问其中的任何元素.而对于三阶张量你可以用't[i, j, k]'来访问其中的任何元素。  
 ### Shape（形状）  
 形状用元组表示(x3,x2,x1),最右边的是低维  
-![shape](http://wx1.sinaimg.cn/mw690/006f10xcly1fmjtuk99v5j30o40koac7.jpg)
+![shape](http://wx1.sinaimg.cn/mw690/006f10xcly1fmjtuk99v5j30o40koac7.jpg)   
+![tensor](http://wx4.sinaimg.cn/mw690/006f10xcly1fmrqs2pbkzj30kg0ju77b.jpg)   
 ### Type（数据类型）  
 一个张量tensor中包含的元素类型都是相通的。  
 ### Partial Execution(局部执行)  
