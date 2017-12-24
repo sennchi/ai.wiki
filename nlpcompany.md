@@ -1,9 +1,9 @@
 # NLP公司  
 
 
-### Google NLP   
-* [google nlp](https://cloud.google.com/natural-language/)
-支持实体识别、情感分析、文本分类等功能，支持英语、日文、中文等10种语言的nlp分析。  
+### Google NLP       
+* [google nlp](https://cloud.google.com/natural-language/)   
+支持实体识别、情感分析、文本分类等功能，支持英语、日文、中文等10种语言的nlp分析。   
 
 ### 微软NLP
 * [microsoft nlp](https://github.com/sennchi/ai/wiki/microsoft)
