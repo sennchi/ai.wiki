@@ -1,7 +1,7 @@
 # 内容管理技术
 
 ## 技术领域  
-### [媒体技术标准](https://github.com/sennchi/ai/wiki/mediatechbiaozhun)
+### [资讯内容分类编码体系](https://github.com/sennchi/ai/wiki/mediatechbiaozhun)
 
 ### 商业内容管理(Business Content Management)  
 * 多文档类型  
