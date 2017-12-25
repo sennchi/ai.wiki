@@ -39,7 +39,7 @@ mp4转avi工具
 全球最大的开源软件基地  
 
 ### 脑图软件  
-[mindnote](https://mindnode.com)  
+*[mindnote](https://mindnode.com)  
 
 ### 翻墙软件 
 * AsTrill  
