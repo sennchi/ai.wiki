@@ -38,6 +38,9 @@ mp4转avi工具
 * [github](https://github.com)  
 全球最大的开源软件基地  
 
+### 脑图软件  
+[mindnote](https://mindnode.com)  
+
 ### 翻墙软件 
 * AsTrill  
 * HideMe APN    
