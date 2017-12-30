@@ -50,7 +50,7 @@ java写的开源nlp框架。
 ### 理解单词  
 * 分词(word segmentation)  
 分词方法可以分为基于词典和基于统计两种方法，最新的方法是多种方法的混合。  
-[日文分词](https://github.com/sennchi/ai/wiki/riwenfenci)
+  * [日文分词](https://github.com/sennchi/ai/wiki/riwenfenci)
 * 词性标注（Part-of-speech tagging）  
   * 词性标注方法  
 词性标注主要分为基于规则的和基于统计的方法。最初采用的方法是隐马尔科夫生成式模型， 然后是判别式的最大熵模型、支持向量机模型，目前学术界通常采用结构感知器模型和条件随机场模型。随着深度学习技术的发展，研究者们也提出了很多有效的基于深层神经网络的词性标注方法。
