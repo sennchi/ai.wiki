@@ -129,52 +129,52 @@ CNN卷积神经网络是一种深度前馈人工神经网络，可以选用CNN�
 智能工具软件是智能编辑部的重要技术支撑。  
 
 ## 八、智能编辑部技术供应商      
-### [新华智云](https://github.com/sennchi/ai/wiki/xhzy)  
+* [新华智云](https://github.com/sennchi/ai/wiki/xhzy)  
 新成立的媒体智能化技术公司。   
-### [百分点](https://github.com/sennchi/ai/wiki/bfd)   
+* [百分点](https://github.com/sennchi/ai/wiki/bfd)   
 提供媒体大数据服务。  
-### [中科闻歌](https://github.com/sennchi/ai/wiki/zkwg)    
+* [中科闻歌](https://github.com/sennchi/ai/wiki/zkwg)    
 提供媒体大数据及nlp服务。  
-### [凡闻科技](https://github.com/sennchi/ai/wiki/fwkj)    
+* [凡闻科技](https://github.com/sennchi/ai/wiki/fwkj)    
 提供媒体大数据服务。  
-### [网智天元](https://github.com/sennchi/ai/wiki/wzty)  
-### [海量](https://github.com/sennchi/ai/wiki/hl)   
+* [网智天元](https://github.com/sennchi/ai/wiki/wzty)  
+* [海量](https://github.com/sennchi/ai/wiki/hl)   
 提供nlp服务。  
-### [荣之联](https://github.com/sennchi/ai/wiki/rzl)   
-### [国双](https://github.com/sennchi/ai/wiki/gs)   
-### [华栖云](https://github.com/sennchi/ai/wiki/hxy)   
-### [极光](https://github.com/sennchi/ai/wiki/jw)   
-### [易观](https://github.com/sennchi/ai/wiki/yg)     
-### 玻森数据  
+* [荣之联](https://github.com/sennchi/ai/wiki/rzl)   
+* [国双](https://github.com/sennchi/ai/wiki/gs)   
+* [华栖云](https://github.com/sennchi/ai/wiki/hxy)   
+* [极光](https://github.com/sennchi/ai/wiki/jw)   
+* [易观](https://github.com/sennchi/ai/wiki/yg)     
+* 玻森数据  
 专业的nlp产品公司。nlp国内做的最好的。    
-* 演示demo：[演示](http://bosonnlp.com/demo?source=home-banner)  
-### 腾讯  
+  * 演示demo：[演示](http://bosonnlp.com/demo?source=home-banner)  
+* 腾讯  
 提供文本、语音、视觉、数据全方位的AI技术。  
-* 腾讯文智演示demo：[演示](http://nlp.qq.com/index.cgi)  
-### 阿里    
-* 阿里NLP演示demo：[演示](https://data.aliyun.com/product/nlp?spm=a2c0j.10657759.765261.335.7aa3b88bG9jXx6)  
-### 东软  
+  * 腾讯文智演示demo：[演示](http://nlp.qq.com/index.cgi)  
+* 阿里    
+  * 阿里NLP演示demo：[演示](https://data.aliyun.com/product/nlp?spm=a2c0j.10657759.765261.335.7aa3b88bG9jXx6)  
+* 东软  
 提供大数据SacaDatainsight，SacaDeepcogni nlp等产品。   
-* 东软Deepcogni演示demo：[演示](http://www.sacadeepcogni.com)  (demo/123456)  
-### 百度  
+  * 东软Deepcogni演示demo：[演示](http://www.sacadeepcogni.com)  (demo/123456)  
+* 百度  
 提供文本、语音、视觉、数据全方位的AI技术。  
-* 百度NLP演示demo：[演示1](http://ai.baidu.com) [演示2](http://ai.baidu.com/tech/nlp)    
-* [百度舆情演示demo](https://github.com/sennchi/ai/wiki/bdyq)   
-### 搜狗    
+  * 百度NLP演示demo：[演示1](http://ai.baidu.com) [演示2](http://ai.baidu.com/tech/nlp)    
+  * [百度舆情演示demo](https://github.com/sennchi/ai/wiki/bdyq)   
+* 搜狗    
 提供nlp技术产品。  
-* 搜狗实验室NLP演示demo：[演示](http://www.sogou.com/labs/webservice/)  
-### [拓尔思TRS](https://github.com/sennchi/ai/wiki/trs)   
+  * 搜狗实验室NLP演示demo：[演示](http://www.sogou.com/labs/webservice/)  
+* [拓尔思TRS](https://github.com/sennchi/ai/wiki/trs)   
 有个nlp产品，也号称提供大数据技术。  
-### 谷歌      
+* 谷歌      
 支持实体识别、情感分析、文本分类等功能，支持英语、日文、中文等10种语言的nlp分析服务。    
-* [google nlp](https://cloud.google.com/natural-language/)   
-### 微软  
+  * [google nlp](https://cloud.google.com/natural-language/)   
+* 微软  
 提供文本、语音、视觉、数据全方位的AI技术。  
-* [microsoft nlp](https://github.com/sennchi/ai/wiki/microsoft)
-### IBM  
-* [IBM Watson API Reference](https://www.ibm.com/watson/developercloud/natural-language-understanding/api/v1/?cm_mc_sid_50200000=1511898418&cm_mc_sid_52640000=1511898418&cm_mc_uid=16310025689415118984187)  
-* [watson-developer-cloud/java-sdk(from github)](https://github.com/watson-developer-cloud/java-sdk)  
-### 亚马逊
-* [Amazon Comprehend NLP](https://github.com/sennchi/ai/wiki/amazonai)
-### Salesforce
-* [Einstein Language API]()
+  * [microsoft nlp](https://github.com/sennchi/ai/wiki/microsoft)
+* IBM  
+  * [IBM Watson API Reference](https://www.ibm.com/watson/developercloud/natural-language-understanding/api/v1/?cm_mc_sid_50200000=1511898418&cm_mc_sid_52640000=1511898418&cm_mc_uid=16310025689415118984187)  
+  * [watson-developer-cloud/java-sdk(from github)](https://github.com/watson-developer-cloud/java-sdk)  
+* 亚马逊
+  * [Amazon Comprehend NLP](https://github.com/sennchi/ai/wiki/amazonai)
+* Salesforce
+  * [Einstein Language API]()
