@@ -85,7 +85,7 @@ MNIST dataset
 * MXNet  
 MxNet被Amazon和很多IT公司支持。  
 * Torch  
-* CNTK(Computational Network)  
+* CNTK(Computational Network Tooltik)  
 微软公司推出 
 * BigDL
 Intel的BigDL另辟蹊径，在CPU上优化深度学习，而且和Spark无缝集成，看起来对于已经使用云计算和大数据工具的公司来说吸引力还是有的。
