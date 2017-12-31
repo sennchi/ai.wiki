@@ -107,6 +107,7 @@ TensorBoard 0.1.8 at http://tony.local:6006 (Press CTRL+C to quit)
 在浏览器中打开http://tony.local:6006  
 注意：在python程序中需要制定log路径  
 > sess.graph contains the graph definition; that enables the Graph Visualizer.  
+> from __future__ import print_function  
 > file_writer = tf.summary.FileWriter('/var/app/software/tensorflow/bin/to/logs', sess.graph)  
   
 或者在python代码中直接写上    
