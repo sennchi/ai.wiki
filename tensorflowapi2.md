@@ -4,8 +4,6 @@
   * decode_csv(value, record_defaults=_CSV_COLUMN_DEFAULTS)    
   * equal(labels, '>50K')   
   * sigmoid  
-  * reshape(output_layer, [-1])   
-Reshape output layer to 1-dim Tensor to return predictions    
   * data    
     * TextLineDataset(data_file)   
       * shuffle(buffer_size=_SHUFFLE_BUFFER)   
@@ -43,19 +41,28 @@ Reshape output layer to 1-dim Tensor to return predictions
   * nn  
     * relu   
     * relu6   
+  * reshape(output_layer, [-1])   
+Reshape output layer to 1-dim Tensor to return predictions    
   * losses    
     * mean_squared_error(labels, predictions)   
     * absolute_difference(labels, predictions)   
-    * log_loss(labels, predictions)    
+    * log_loss(labels, predictions)     
   * metrics   
     * root_mean_squared_error(tf.cast(labels, tf.float64), predictions)    
+  * cast(labels, tf.float64)    
   * train   
     * GradientDescentOptimizer(learning_rate=params["learning_rate"])   
       * minimize(loss=loss, global_step=tf.train.get_global_step())    
     * FtrlOptimizer(learning_rate=0.1,l1_regularization_strength=1.0,l2_regularization_strength=1.0))   
     * get_global_step()    
+  * SparseTensor(indices=[[0,1], [2,4]],values=[6, 0.5],dense_shape=[3, 5])    
   * estimator  
 已经包含几个预制的评估器LinearClassifier、LinearRegressor、DNNClassifier、DNNRegressor、DNNLinearCombinedClassifier、DNNLinearCombinedRegressor。    
+    * ModeKeys  
+      * TRAIN  
+      * EVAL  
+      * PREDICT   
+    * EstimatorSpec(mode=mode,predictions={"ages": predictions})      
     * LinearClassifier(
     model_dir=model_dir, feature_columns=base_columns + crossed_columns,optimizer=tf.train.FtrlOptimizer(learning_rate=0.1,l1_regularization_strength=1.0,l2_regularization_strength=1.0))      
 l1和l2参数解决过拟合的问题。   
@@ -83,15 +90,8 @@ l1和l2参数解决过拟合的问题。
 把numpy arrays传给input函数。  
       * pandas_input_fn(x=pd.DataFrame({"x": x_data}),y=pd.Series(y_data),...)   
 把pandas dataframes传给input函数。  
-    * ModeKeys  
-      * TRAIN  
-      * EVAL  
-      * PREDICT  
-    * EstimatorSpec   
-  * SparseTensor(indices=[[0,1], [2,4]],values=[6, 0.5],dense_shape=[3, 5])  
   * logging   
     * set_verbosity(tf.logging.INFO)   
     * INFO  
-  * cast(labels, tf.float64)    
 
 
