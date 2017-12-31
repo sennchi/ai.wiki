@@ -31,7 +31,7 @@
   * losses  
   * estimator  
 已经包含几个预制的评估器LinearClassifier、LinearRegressor、DNNClassifier、DNNRegressor、DNNLinearCombinedClassifier、DNNLinearCombinedRegressor。    
-    * LinearClassifier  
+    * LinearClassifier(model_dir=model_dir, feature_columns=base_columns + crossed_columns)     
     * LinearRegressor  
     * DNNClassifier  
     * DNNRegressor    
@@ -44,8 +44,6 @@
       * predict(input_fn=predict_input_fn)   
     * inputs    
       * numpy_input_fn(x={"x": np.array(training_set.data)},y=np.array(training_set.target),num_epochs=None,shuffle=True)    
-
-
 
 
 
