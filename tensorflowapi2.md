@@ -78,9 +78,7 @@ l1和l2参数解决过拟合的问题。
 配置神经网络。  
     * dense(inputs=input_layer, units=10, activation=tf.nn.relu)  
 创建神经网络的全连隐藏层。    
-  * nn  
-    * relu   
-    * relu6   
+
   * reshape(output_layer, [-1])   
 Reshape output layer to 1-dim Tensor to return predictions    
   * losses    
@@ -100,23 +98,47 @@ Reshape output layer to 1-dim Tensor to return predictions
 * tf  
   * float32  
   * constant(3.0, dtype=tf.float32)   
-  * placeholder(tf.float32)  
+  * zeros([hidden1_units])    
+使用0初始化变量。  
+  * truncated_normal([IMAGE_PIXELS, hidden1_units],stddev=1.0 / math.sqrt(float(IMAGE_PIXELS)))    
+使用随机分布初始化变量。   
+  * Variable(tf.zeros([hidden1_units]),name='biases')   
+  * placeholder(tf.float32, shape=(batch_size,mnist.IMAGE_PIXELS))      
   * get_variable("W", [1], dtype=tf.float64)   
-  * global_variables_initializer()  
   * add(node1, node2)   
   * assign(W, [-1.])   
   * assign_add(global_step, 1)    
+  * matmul(images, weights)  
+矩阵乘法。  
+  * nn  
+    * relu(tf.matmul(images, weights) + biases)    
+    * relu6     
+    * sparse_softmax_cross_entropy_with_logits(labels=labels, logits=logits, name='xentropy')    
+  * name_scope('hidden1')  
   * square(linear_model - y)    
   * reduce_sum(tf.square(y - labels))   
 线性回归损失函数。     
+  * reduce_mean(cross_entropy, name='xentropy_mean')   
   * group(optimizer.minimize(loss),tf.assign_add(global_step, 1))   
-  * Session()   
-    * run([node1, node2])    
   * train   
     * get_global_step()    
     * GradientDescentOptimizer(learning_rate=params["learning_rate"])   
       * minimize(loss=loss, global_step=tf.train.get_global_step())    
     * FtrlOptimizer(learning_rate=0.1,l1_regularization_strength=1.0,l2_regularization_strength=1.0))   
+    * Saver()   
+      * save(sess, FLAGS.train_dir, global_step=step)   
+      * restore(sess, FLAGS.train_dir)   
+  * summary   
+    * scalar('loss', loss)   
+    * merge_all()   
+    * FileWriter(FLAGS.train_dir, sess.graph)      
+      * add_summary(summary_str, step)    
+  * Graph()    
+    * as_default()     
+  * Session()   
+    * run([train_op, loss],feed_dict=feed_dict)      
+  * global_variables_initializer()   
+
 
 
 
