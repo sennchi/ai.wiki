@@ -29,9 +29,15 @@
 嵌套组合列   
   * layers  
   * losses  
+  * train   
+    * FtrlOptimizer(learning_rate=0.1,l1_regularization_strength=1.0,l2_regularization_strength=1.0))    
   * estimator  
 已经包含几个预制的评估器LinearClassifier、LinearRegressor、DNNClassifier、DNNRegressor、DNNLinearCombinedClassifier、DNNLinearCombinedRegressor。    
-    * LinearClassifier(model_dir=model_dir, feature_columns=base_columns + crossed_columns)     
+    * LinearClassifier(
+    model_dir=model_dir, feature_columns=base_columns + crossed_columns,optimizer=tf.train.FtrlOptimizer(learning_rate=0.1,l1_regularization_strength=1.0,l2_regularization_strength=1.0))      
+l1和l2参数解决过拟合的问题。   
+      * train(input_fn=lambda: input_fn(train_data, num_epochs, True, batch_size))   
+      * evaluate(input_fn=lambda: input_fn(test_data, 1, False, batch_size))  
     * LinearRegressor  
     * DNNClassifier  
     * DNNRegressor    
@@ -44,7 +50,6 @@
       * predict(input_fn=predict_input_fn)   
     * inputs    
       * numpy_input_fn(x={"x": np.array(training_set.data)},y=np.array(training_set.target),num_epochs=None,shuffle=True)    
-
 
 
 
