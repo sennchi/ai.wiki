@@ -3,17 +3,24 @@
     * Exists(data_file)   
   * decode_csv(value, record_defaults=_CSV_COLUMN_DEFAULTS)    
   * equal(labels, '>50K')   
+  * sigmoid  
+  * reshape(output_layer, [-1])   
+Reshape output layer to 1-dim Tensor to return predictions    
   * data    
     * TextLineDataset(data_file)   
       * shuffle(buffer_size=_SHUFFLE_BUFFER)   
   * contrib  
+    * layers    
+      * real_valued_column()   
     * learn  
       * datasets   
         * base  
           * load_csv_with_header(filename=IRIS_TRAINING,target_dtype=np.int,features_dtype=np.float32)    
             * data   
             * target  
+          * load_csv_without_header(filename=abalone_train, target_dtype=np.int, features_dtype=np.float64)   
   * feature_column   
+配置神经网络。  
     * numeric_column("x", shape=[4])    
     * numeric_column('age')  
 属于连续特征列。  
@@ -27,10 +34,26 @@
 组合列   
     * crossed_column([age_buckets, 'education', 'occupation'], hash_bucket_size=1000)   
 嵌套组合列   
+    * input_layer(features=features, feature_columns=[age, height, weight])   
+创建神经网络的输入层。  
   * layers  
-  * losses  
+配置神经网络。  
+    * dense(inputs=input_layer, units=10, activation=tf.nn.relu)  
+创建神经网络的全连隐藏层。    
+  * nn  
+    * relu   
+    * relu6   
+  * losses    
+    * mean_squared_error(labels, predictions)   
+    * absolute_difference(labels, predictions)   
+    * log_loss(labels, predictions)    
+  * metrics   
+    * root_mean_squared_error(tf.cast(labels, tf.float64), predictions)    
   * train   
-    * FtrlOptimizer(learning_rate=0.1,l1_regularization_strength=1.0,l2_regularization_strength=1.0))    
+    * GradientDescentOptimizer(learning_rate=params["learning_rate"])   
+      * minimize(loss=loss, global_step=tf.train.get_global_step())    
+    * FtrlOptimizer(learning_rate=0.1,l1_regularization_strength=1.0,l2_regularization_strength=1.0))   
+    * get_global_step()    
   * estimator  
 已经包含几个预制的评估器LinearClassifier、LinearRegressor、DNNClassifier、DNNRegressor、DNNLinearCombinedClassifier、DNNLinearCombinedRegressor。    
     * LinearClassifier(
@@ -40,19 +63,35 @@ l1和l2参数解决过拟合的问题。
       * evaluate(input_fn=lambda: input_fn(test_data, 1, False, batch_size))  
     * LinearRegressor  
     * DNNClassifier  
-    * DNNRegressor    
+    * DNNRegressor(feature_columns=feature_cols,hidden_units=[10, 10], model_dir="/tmp/boston_model")    
+      * predict(input_fn=get_input_fn(prediction_set, num_epochs=1, shuffle=False))     
     * DNNLinearCombinedClassifier   
     * DNNLinearCombinedRegressor    
-    * DNNClassifier(feature_columns=feature_columns,hidden_units=[10, 20, 10],n_classes=3,model_dir="/tmp/iris_model")   
-利用这个类可以定制自己的评估器    
+    * DNNClassifier(feature_columns=feature_columns,hidden_units=[10, 20, 10],n_classes=3,model_dir="/tmp/iris_model")      
+    * DNNClassifier(feature_columns=[age, height, weight],hidden_units=[10, 10, 10],
+                                   activation_fn=tf.nn.relu,
+                                   dropout=0.2,
+                                   n_classes=3,
+                                   optimizer="Adam")  
       * train(input_fn=train_input_fn, steps=2000)   
       * evaluate(input_fn=test_input_fn)["accuracy"]    
       * predict(input_fn=predict_input_fn)   
+    * Estimator(model_fn=model_fn, params=model_params)   
+利用这个类可以定制自己的评估器   
     * inputs    
       * numpy_input_fn(x={"x": np.array(training_set.data)},y=np.array(training_set.target),num_epochs=None,shuffle=True)   
 把numpy arrays传给input函数。  
       * pandas_input_fn(x=pd.DataFrame({"x": x_data}),y=pd.Series(y_data),...)   
 把pandas dataframes传给input函数。  
+    * ModeKeys  
+      * TRAIN  
+      * EVAL  
+      * PREDICT  
+    * EstimatorSpec   
   * SparseTensor(indices=[[0,1], [2,4]],values=[6, 0.5],dense_shape=[3, 5])  
+  * logging   
+    * set_verbosity(tf.logging.INFO)   
+    * INFO  
+  * cast(labels, tf.float64)    
 
 
