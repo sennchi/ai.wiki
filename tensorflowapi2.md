@@ -49,7 +49,10 @@ l1和l2参数解决过拟合的问题。
       * evaluate(input_fn=test_input_fn)["accuracy"]    
       * predict(input_fn=predict_input_fn)   
     * inputs    
-      * numpy_input_fn(x={"x": np.array(training_set.data)},y=np.array(training_set.target),num_epochs=None,shuffle=True)    
-
+      * numpy_input_fn(x={"x": np.array(training_set.data)},y=np.array(training_set.target),num_epochs=None,shuffle=True)   
+把numpy arrays传给input函数。  
+      * pandas_input_fn(x=pd.DataFrame({"x": x_data}),y=pd.Series(y_data),...)   
+把pandas dataframes传给input函数。  
+  * SparseTensor(indices=[[0,1], [2,4]],values=[6, 0.5],dense_shape=[3, 5])  
 
 
