@@ -1,3 +1,6 @@
+
+***
+> 高级API  
 * tf  
   * gfile   
     * Exists(data_file)   
@@ -34,14 +37,22 @@
 嵌套组合列   
     * input_layer(features=features, feature_columns=[age, height, weight])   
 创建神经网络的输入层。  
+    * inputs    
+创建模型的输入函数。  
+      * numpy_input_fn(x={"x": np.array(training_set.data)},y=np.array(training_set.target),num_epochs=None,shuffle=True)   
+把numpy arrays传给input函数。  
+      * pandas_input_fn(x=pd.DataFrame({"x": x_data}),y=pd.Series(y_data),...)   
+把pandas dataframes传给input函数。   
   * estimator  
-estimator中已经包含几个已经做好的模型LinearClassifier、LinearRegressor、DNNClassifier、DNNRegressor、DNNLinearCombinedClassifier、DNNLinearCombinedRegressor。    
+estimator中已经包含几个已经预定义做好的模型LinearClassifier、LinearRegressor、DNNClassifier、DNNRegressor、DNNLinearCombinedClassifier、DNNLinearCombinedRegressor。也可以定制开发自己的模型。      
+    * LinearRegressor(feature_columns=feature_columns)    
+      * train(input_fn=input_fn, steps=1000)    
+      * evaluate(input_fn=train_input_fn)   
     * LinearClassifier(
     model_dir=model_dir, feature_columns=base_columns + crossed_columns,optimizer=tf.train.FtrlOptimizer(learning_rate=0.1,l1_regularization_strength=1.0,l2_regularization_strength=1.0))      
 l1和l2参数解决过拟合的问题。   
       * train(input_fn=lambda: input_fn(train_data, num_epochs, True, batch_size))   
       * evaluate(input_fn=lambda: input_fn(test_data, 1, False, batch_size))  
-    * LinearRegressor  
     * DNNClassifier  
     * DNNRegressor(feature_columns=feature_cols,hidden_units=[10, 10], model_dir="/tmp/boston_model")    
       * predict(input_fn=get_input_fn(prediction_set, num_epochs=1, shuffle=False))     
@@ -58,11 +69,6 @@ l1和l2参数解决过拟合的问题。
       * predict(input_fn=predict_input_fn)   
     * Estimator(model_fn=model_fn, params=model_params)   
 利用这个类可以定制自己的模型       
-    * inputs    
-      * numpy_input_fn(x={"x": np.array(training_set.data)},y=np.array(training_set.target),num_epochs=None,shuffle=True)   
-把numpy arrays传给input函数。  
-      * pandas_input_fn(x=pd.DataFrame({"x": x_data}),y=pd.Series(y_data),...)   
-把pandas dataframes传给input函数。   
     * EstimatorSpec(mode=mode,predictions={"ages": predictions})      
     * ModeKeys  
       * TRAIN  
@@ -84,13 +90,34 @@ Reshape output layer to 1-dim Tensor to return predictions
   * metrics   
     * root_mean_squared_error(tf.cast(labels, tf.float64), predictions)    
   * cast(labels, tf.float64)    
-  * train   
-    * GradientDescentOptimizer(learning_rate=params["learning_rate"])   
-      * minimize(loss=loss, global_step=tf.train.get_global_step())    
-    * FtrlOptimizer(learning_rate=0.1,l1_regularization_strength=1.0,l2_regularization_strength=1.0))   
-    * get_global_step()    
   * SparseTensor(indices=[[0,1], [2,4]],values=[6, 0.5],dense_shape=[3, 5])     
   * logging   
     * set_verbosity(tf.logging.INFO)   
     * INFO  
+
+***
+> 底层API  
+* tf  
+  * float32  
+  * constant(3.0, dtype=tf.float32)   
+  * placeholder(tf.float32)  
+  * get_variable("W", [1], dtype=tf.float64)   
+  * global_variables_initializer()  
+  * add(node1, node2)   
+  * assign(W, [-1.])   
+  * assign_add(global_step, 1)    
+  * square(linear_model - y)    
+  * reduce_sum(tf.square(y - labels))   
+线性回归损失函数。     
+  * group(optimizer.minimize(loss),tf.assign_add(global_step, 1))   
+  * Session()   
+    * run([node1, node2])    
+  * train   
+    * get_global_step()    
+    * GradientDescentOptimizer(learning_rate=params["learning_rate"])   
+      * minimize(loss=loss, global_step=tf.train.get_global_step())    
+    * FtrlOptimizer(learning_rate=0.1,l1_regularization_strength=1.0,l2_regularization_strength=1.0))   
+
+
+
 
