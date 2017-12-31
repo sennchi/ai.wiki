@@ -1,4 +1,11 @@
 * tf  
+  * gfile   
+    * Exists(data_file)   
+  * decode_csv(value, record_defaults=_CSV_COLUMN_DEFAULTS)    
+  * equal(labels, '>50K')   
+  * data    
+    * TextLineDataset(data_file)   
+      * shuffle(buffer_size=_SHUFFLE_BUFFER)   
   * contrib  
     * learn  
       * datasets   
@@ -8,6 +15,18 @@
             * target  
   * feature_column   
     * numeric_column("x", shape=[4])    
+    * numeric_column('age')  
+属于连续特征列。  
+    * bucketized_column(age, boundaries=[18, 25, 30, 35, 40, 45, 50, 55, 60, 65])   
+属于连续分组非线性特征列。  
+    * categorical_column_with_vocabulary_list('relationship', ['Husband', 'Not-in-family', 'Wife', 'Own-child', 'Unmarried','Other-relative'])     
+属于离散特征列。    
+    * categorical_column_with_hash_bucket('occupation', hash_bucket_size=1000)   
+属于离散特征列。    
+    * crossed_column(['education', 'occupation'], hash_bucket_size=1000)   
+组合列   
+    * crossed_column([age_buckets, 'education', 'occupation'], hash_bucket_size=1000)   
+嵌套组合列   
   * layers  
   * losses  
   * estimator  
@@ -25,7 +44,6 @@
       * predict(input_fn=predict_input_fn)   
     * inputs    
       * numpy_input_fn(x={"x": np.array(training_set.data)},y=np.array(training_set.target),num_epochs=None,shuffle=True)    
-
 
 
 
