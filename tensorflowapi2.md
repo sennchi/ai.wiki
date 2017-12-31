@@ -34,35 +34,8 @@
 嵌套组合列   
     * input_layer(features=features, feature_columns=[age, height, weight])   
 创建神经网络的输入层。  
-  * layers  
-配置神经网络。  
-    * dense(inputs=input_layer, units=10, activation=tf.nn.relu)  
-创建神经网络的全连隐藏层。    
-  * nn  
-    * relu   
-    * relu6   
-  * reshape(output_layer, [-1])   
-Reshape output layer to 1-dim Tensor to return predictions    
-  * losses    
-    * mean_squared_error(labels, predictions)   
-    * absolute_difference(labels, predictions)   
-    * log_loss(labels, predictions)     
-  * metrics   
-    * root_mean_squared_error(tf.cast(labels, tf.float64), predictions)    
-  * cast(labels, tf.float64)    
-  * train   
-    * GradientDescentOptimizer(learning_rate=params["learning_rate"])   
-      * minimize(loss=loss, global_step=tf.train.get_global_step())    
-    * FtrlOptimizer(learning_rate=0.1,l1_regularization_strength=1.0,l2_regularization_strength=1.0))   
-    * get_global_step()    
-  * SparseTensor(indices=[[0,1], [2,4]],values=[6, 0.5],dense_shape=[3, 5])    
   * estimator  
-已经包含几个预制的评估器LinearClassifier、LinearRegressor、DNNClassifier、DNNRegressor、DNNLinearCombinedClassifier、DNNLinearCombinedRegressor。    
-    * ModeKeys  
-      * TRAIN  
-      * EVAL  
-      * PREDICT   
-    * EstimatorSpec(mode=mode,predictions={"ages": predictions})      
+estimator中已经包含几个已经做好的模型LinearClassifier、LinearRegressor、DNNClassifier、DNNRegressor、DNNLinearCombinedClassifier、DNNLinearCombinedRegressor。    
     * LinearClassifier(
     model_dir=model_dir, feature_columns=base_columns + crossed_columns,optimizer=tf.train.FtrlOptimizer(learning_rate=0.1,l1_regularization_strength=1.0,l2_regularization_strength=1.0))      
 l1和l2参数解决过拟合的问题。   
@@ -84,14 +57,40 @@ l1和l2参数解决过拟合的问题。
       * evaluate(input_fn=test_input_fn)["accuracy"]    
       * predict(input_fn=predict_input_fn)   
     * Estimator(model_fn=model_fn, params=model_params)   
-利用这个类可以定制自己的评估器   
+利用这个类可以定制自己的模型       
     * inputs    
       * numpy_input_fn(x={"x": np.array(training_set.data)},y=np.array(training_set.target),num_epochs=None,shuffle=True)   
 把numpy arrays传给input函数。  
       * pandas_input_fn(x=pd.DataFrame({"x": x_data}),y=pd.Series(y_data),...)   
-把pandas dataframes传给input函数。  
+把pandas dataframes传给input函数。   
+    * EstimatorSpec(mode=mode,predictions={"ages": predictions})      
+    * ModeKeys  
+      * TRAIN  
+      * EVAL  
+      * PREDICT   
+  * layers  
+配置神经网络。  
+    * dense(inputs=input_layer, units=10, activation=tf.nn.relu)  
+创建神经网络的全连隐藏层。    
+  * nn  
+    * relu   
+    * relu6   
+  * reshape(output_layer, [-1])   
+Reshape output layer to 1-dim Tensor to return predictions    
+  * losses    
+    * mean_squared_error(labels, predictions)   
+    * absolute_difference(labels, predictions)   
+    * log_loss(labels, predictions)     
+  * metrics   
+    * root_mean_squared_error(tf.cast(labels, tf.float64), predictions)    
+  * cast(labels, tf.float64)    
+  * train   
+    * GradientDescentOptimizer(learning_rate=params["learning_rate"])   
+      * minimize(loss=loss, global_step=tf.train.get_global_step())    
+    * FtrlOptimizer(learning_rate=0.1,l1_regularization_strength=1.0,l2_regularization_strength=1.0))   
+    * get_global_step()    
+  * SparseTensor(indices=[[0,1], [2,4]],values=[6, 0.5],dense_shape=[3, 5])     
   * logging   
     * set_verbosity(tf.logging.INFO)   
     * INFO  
-
 
