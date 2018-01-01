@@ -111,7 +111,16 @@ Reshape output layer to 1-dim Tensor to return predictions
   * nn  
     * relu(tf.matmul(images, weights) + biases)    
     * relu6      
+    * softmax(y)   
+    * conv2d(x, W, strides=[1, 1, 1, 1], padding='SAME')   
+    * max_pool(x, ksize=[1, 2, 2, 1],
+                        strides=[1, 2, 2, 1], padding='SAME')    
+    * dropout(h_fc1, keep_prob)    
     * in_top_k(logits, labels, 1)    
+    * softmax_cross_entropy_with_logits(labels=y_, logits=y))   
+    * nce_loss(weights=nce_weights,biases=nce_biases,labels=train_labels,inputs=embed,
+                     num_sampled=num_sampled,
+                     num_classes=vocabulary_size))    
   * losses    
     * sparse_softmax_cross_entropy(labels=labels, logits=logits)   
     * mean_squared_error(labels, predictions)   
@@ -140,9 +149,9 @@ Reshape output layer to 1-dim Tensor to return predictions
     * as_default()     
   * Session()   
     * run([train_op, loss],feed_dict=feed_dict)      
+  * InteractiveSession()   
   * global_variables_initializer()   
   * ConfigProto(log_device_placement=True)    
   * argmax(logits, 1)   
-
 
 
