@@ -121,7 +121,7 @@ svm的tensorflow实现代码例子[(Linear SVM github源码)](https://github.com
 * 增强学习Reinforcement Learning  
 * 序列-序列模型  
 * word2vec  
- 
+* [Dropout](https://www.cs.toronto.edu/~hinton/absps/JMLRdropout.pdf)    
 ### 开源项目  
 [nlp开源项目](https://github.com/sennchi/ai/wiki/nlp)  
 
