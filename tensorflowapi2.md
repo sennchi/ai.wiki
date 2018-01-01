@@ -8,8 +8,29 @@
   * equal(labels, '>50K')   
   * sigmoid  
   * data    
+    * Dataset   
+Dataset中包含了很多元素element，每个元素包含1个或多个张量tensor，张量tensor是一个嵌套结构。Dataset中的每个元素element要用
+Iterator去取出来。        
+      * from_tensors()    
+      * from_tensor_slices()    
+      * zip((dataset1, dataset2))   
+      * map()          
+用作Dataset变换，返回变换后的Dataset。     
+      * flat_map()    
+用作Dataset变换，返回变换后的Dataset。   
+      * filter()    
+用作Dataset变换，返回变换后的Dataset。   
+      * range(100)    
+      * skip()   
+      * make_one_shot_iterator()    
+      * make_initializable_iterator()   
+    * TFRecordDataset   
     * TextLineDataset(data_file)   
       * shuffle(buffer_size=_SHUFFLE_BUFFER)   
+    * Iterator   
+使用Iterator取Dataset中的一个元素element，一个元素element中会包含1个或多个张量tensor。   
+      * initializer   
+      * get_next()    
   * contrib  
     * layers    
       * real_valued_column()   
@@ -45,6 +66,25 @@
 把numpy arrays传给input函数。  
       * pandas_input_fn(x=pd.DataFrame({"x": x_data}),y=pd.Series(y_data),...)   
 把pandas dataframes传给input函数。   
+  * layers  
+配置神经网络。  
+    * dense(inputs=input_layer, units=10, activation=tf.nn.relu)  
+创建神经网络的全连隐藏层。    
+    * dropout
+    * flatten
+    * conv1d
+    * conv2d
+    * conv3d
+    * separable_conv2d
+    * conv2d_transpose
+    * conv3d_transpose
+    * average_pooling1d
+    * max_pooling1d
+    * average_pooling2d
+    * max_pooling2d
+    * average_pooling3d
+    * max_pooling3d
+    * batch_normalization  
   * estimator  
 estimator中已经包含几个已经预定义做好的模型LinearClassifier、LinearRegressor、DNNClassifier、DNNRegressor、DNNLinearCombinedClassifier、DNNLinearCombinedRegressor。也可以定制开发自己的模型。    
     * BaselineClassifier   
@@ -82,10 +122,6 @@ l1和l2参数解决过拟合的问题。
 评估   
       * PREDICT    
 预测  
-  * layers  
-配置神经网络。  
-    * dense(inputs=input_layer, units=10, activation=tf.nn.relu)  
-创建神经网络的全连隐藏层。    
   * reshape(output_layer, [-1])   
 Reshape output layer to 1-dim Tensor to return predictions    
   * metrics   
@@ -159,4 +195,4 @@ Reshape output layer to 1-dim Tensor to return predictions
   * global_variables_initializer()   
   * ConfigProto(log_device_placement=True)    
   * argmax(logits, 1)   
-
+  * rank(my3d)   
