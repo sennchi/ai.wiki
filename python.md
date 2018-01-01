@@ -133,4 +133,6 @@ from sound.effects.echo import echofilter
 echofilter(input, output, delay=0.7, atten=4)  
 
 ### 网络教程  
-[Aidemy python在线讲座](https://aidemy.net)   
+* [Aidemy python在线讲座](https://aidemy.net)   
+* [Datacamp python在线讲座](https://www.datacamp.com)   
+
