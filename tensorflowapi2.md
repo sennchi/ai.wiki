@@ -13,6 +13,8 @@
   * contrib  
     * layers    
       * real_valued_column()   
+      * flatten(x)   
+      * fully_connected(images_flat, 62, tf.nn.relu)    
     * learn  
       * datasets   
         * base  
@@ -78,7 +80,6 @@ l1和l2参数解决过拟合的问题。
 配置神经网络。  
     * dense(inputs=input_layer, units=10, activation=tf.nn.relu)  
 创建神经网络的全连隐藏层。    
-
   * reshape(output_layer, [-1])   
 Reshape output layer to 1-dim Tensor to return predictions    
   * metrics   
@@ -118,6 +119,7 @@ Reshape output layer to 1-dim Tensor to return predictions
     * log_loss(labels, predictions)     
   * train   
     * get_global_step()    
+    * AdamOptimizer(learning_rate=0.001).minimize(loss)   
     * GradientDescentOptimizer(learning_rate=params["learning_rate"])   
       * minimize(loss=loss, global_step=tf.train.get_global_step())    
     * FtrlOptimizer(learning_rate=0.1,l1_regularization_strength=1.0,l2_regularization_strength=1.0))   
@@ -139,7 +141,8 @@ Reshape output layer to 1-dim Tensor to return predictions
   * Session()   
     * run([train_op, loss],feed_dict=feed_dict)      
   * global_variables_initializer()   
-
+  * ConfigProto(log_device_placement=True)    
+  * argmax(logits, 1)   
 
 
 
