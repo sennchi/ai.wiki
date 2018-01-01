@@ -46,7 +46,9 @@
       * pandas_input_fn(x=pd.DataFrame({"x": x_data}),y=pd.Series(y_data),...)   
 把pandas dataframes传给input函数。   
   * estimator  
-estimator中已经包含几个已经预定义做好的模型LinearClassifier、LinearRegressor、DNNClassifier、DNNRegressor、DNNLinearCombinedClassifier、DNNLinearCombinedRegressor。也可以定制开发自己的模型。      
+estimator中已经包含几个已经预定义做好的模型LinearClassifier、LinearRegressor、DNNClassifier、DNNRegressor、DNNLinearCombinedClassifier、DNNLinearCombinedRegressor。也可以定制开发自己的模型。    
+    * BaselineClassifier   
+    * BaselineRegressor     
     * LinearRegressor(feature_columns=feature_columns)    
       * train(input_fn=input_fn, steps=1000)    
       * evaluate(input_fn=train_input_fn)   
@@ -69,13 +71,17 @@ l1和l2参数解决过拟合的问题。
       * train(input_fn=train_input_fn, steps=2000)   
       * evaluate(input_fn=test_input_fn)["accuracy"]    
       * predict(input_fn=predict_input_fn)   
-    * Estimator(model_fn=model_fn, params=model_params)   
+    * Estimator(model_fn=model_fn, model_dir=None, config=None,params=model_params)   
 利用这个类可以定制自己的模型       
+      * model_fn(features, labels, mode, config)    
     * EstimatorSpec(mode=mode,predictions={"ages": predictions})      
     * ModeKeys  
-      * TRAIN  
+      * TRAIN    
+训练  
       * EVAL  
-      * PREDICT   
+评估   
+      * PREDICT    
+预测  
   * layers  
 配置神经网络。  
     * dense(inputs=input_layer, units=10, activation=tf.nn.relu)  
@@ -153,5 +159,4 @@ Reshape output layer to 1-dim Tensor to return predictions
   * global_variables_initializer()   
   * ConfigProto(log_device_placement=True)    
   * argmax(logits, 1)   
-
 
