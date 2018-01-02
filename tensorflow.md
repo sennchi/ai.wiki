@@ -4,6 +4,19 @@ tensorflow Github官网: [https://github.com/tensorflow](https://github.com/tens
 tensorflow 正式官网-需翻墙: [https://www.tensorflow.org](https://www.tensorflow.org)  
 tensorflow 中国社区: [http://www.tensorfly.cn](http://www.tensorfly.cn)   
 
+用tensorflow建模的步骤   
+1，物理世界的数学表达----》》tensor   
+2，模型可处理的数学表达----》》DataSet   
+3，构建神经网络------》》权重、偏差、激活函数   
+   -输入层
+   -隐藏层-------》》卷积层、池化层、全连层、丢弃层等   
+   -输出层     
+4，选择loss函数-------》》交叉熵等      
+4，选择优化器------》》梯度下降、AdamOptimizer等         
+5，训练train   
+6，评估evaluate    
+7，预测predict     
+
 # 架构    
 ## 整体架构  
 tensorflow系统架构图  
