@@ -29,4 +29,4 @@ Skip-gram Model模型的输入是一个单词（用该单词在词典中的序�
   * 4，进行训练让损失最小从而得出最优参数。    
 
 ### Skip-gram模型原理  
-![Skip-gram](http://wx2.sinaimg.cn/mw690/006f10xcly1fmrufooqhyj312q0bq40d.jpg)  
+给定一个单词，预测其上下文即左右临近单词。 
