@@ -138,7 +138,19 @@ TensorBoard 0.1.8 at http://tony.local:6006 (Press CTRL+C to quit)
 > tony:bin xdwang ./tensorboard  --logdir=/var/app/software/tensorflow/bin/to/logs   
 TensorBoard 0.1.8 at http://tony.local:6006 (Press CTRL+C to quit)   
 
+# 扩展tensorflow库，自定义c++制作的op库扩展tensorflow   
+mac机器下扩展tensorflow，编译c++制作的op库   
+* step1：进入tensorflow虚拟机环境   
+source   /var/app/software/tensorflow/bin/activate   
+* step2：TF_INC=$(python3 -c 'import tensorflow as tf; print(tf.sysconfig.get_include())')   
+* step3：g++ -undefined dynamic_lookup -std=c++11 -shared word2vec_ops.cc word2vec_kernels.cc -o word2vec_ops.so -fPIC -I $TF_INC -O2 -D_GLIBCXX_USE_CXX11_ABI=0     
+生成新的op接口word2vec_ops。
+* step4：从python中调用c++制作的库      
+import tensorflow as tf   
+word2vec = tf.load_op_library(os.path.join(os.path.dirname(os.path.realpath(__file__)), 'word2vec_ops.so'))    
+   
 
+  
 # tensorflow教程  
 [代码帮助文档github](https://github.com/tensorflow/tensorflow/tree/227fc9f811eee28a2f1471aac4933f312c21479b/tensorflow/docs_src/api_guides/python)    
 TensorFlow and Deep Learning without a PhD, Part 1 (Google Cloud Next '17)[youtube视频](https://www.youtube.com/watch?v=u4alGiomYP4)    
