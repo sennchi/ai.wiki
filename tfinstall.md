@@ -145,6 +145,10 @@ fibo.py			test1.py		xianxinghuigui2.py
 /Users/xdwang/dl  
 (tensorflow) tony:dl xdwang$  
 
+### 在tensorflow虚拟机下安装IPython     
+source /var/app/software/tensorflow/bin/activate     
+(tensorflow) tony:~ xdwang$ pip3 install ipython    
+note:在tensorflow虚拟机中安装ipython之后，在intellij工程中引用import IPython就不会报错了。    
 
 ### tensorflow和intellij ieda集成设置
 在intellij中集成tensorflow的步骤：  
