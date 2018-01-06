@@ -2,6 +2,11 @@
 产品、卖点、买房、卖方
 
 ***   
+### 综合型   
+* 媒体中央厨房  
+国内媒体中央厨房的案例很多了，具体参照下图：
+![zhongyangchufang1](http://wx4.sinaimg.cn/mw690/006f10xcly1fn6q9m3r87j30ip0jn77o.jpg)   
+![zhongyangchufang2](http://wx1.sinaimg.cn/mw690/006f10xcly1fn6qa1qd33j30iq0mm78a.jpg)
 ### 采集业务   
 * 智能填报   
   * 卖方  
