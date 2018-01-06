@@ -25,16 +25,14 @@
 和zaker有合作，  
   * [云南日报报业集团](https://github.com/sennchi/ai/wiki/ynrb)   
   * 大众报业集团  
+技术部主任宫魁， 
   * 温州日报报业集团  
   * 河北日报报业集团  
   * 深圳报业集团  
-  * [浙江日报](https://github.com/sennchi/ai/wiki/zjrb)  
-
-技术部主任宫魁，    
+  * [浙江日报](https://github.com/sennchi/ai/wiki/zjrb)     
 * 晚报/都市报  
 * 财经报  
   * [经济日报社](https://github.com/sennchi/ai/wiki/jjrb)    
-
 * 行业报  
   * 中国石化报  
   * 中国民航报社  
@@ -47,7 +45,18 @@
 * CCTV
 ### 通讯社  
 * [新华社](https://github.com/sennchi/ai/wiki/xhs)     
-  * 中经社
+  * 中经社  
+    * 新华丝路事业部  
+    * 新华财经事业部  
+    * 新华智库事业部  
+    * 新华信用事业部  
+    * 技术与数据中心  
+      * 决策链条   
+总经理冯坚、处长蔡津津、处长王勇、pm李超、keyman卢飞、候克威、姜国纬    
+      * 合作厂商     
+      * 已建项目   
+      * 在建项目   
+      * 拟建项目   
 ### 电影  
 ### 音像制品    
 
