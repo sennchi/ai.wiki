@@ -11,10 +11,10 @@
 
  
 ## 二、技术  
-## 三、[需求](https://github.com/sennchi/ai/wiki/medianeeds)  
-## 四、[产品](https://github.com/sennchi/ai/wiki/mediaproduct)  
-## 五、[公司](https://github.com/sennchi/ai/wiki/mediatechcompany) 
-## 六、[客户](https://github.com/sennchi/ai/wiki/mediacompany)
+## 三、[需求](https://github.com/sennchi/ai/wiki/mtxq)  
+## 四、[产品](https://github.com/sennchi/ai/wiki/mtcp)  
+## 五、[公司](https://github.com/sennchi/ai/wiki/mtgs) 
+## 六、[客户](https://github.com/sennchi/ai/wiki/mtkh)
 ## 七、专家  
 * 谢胜和  
 中国新闻技术工作者联合会理事长(2017年)  
